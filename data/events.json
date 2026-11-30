@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T03:44:51.014263+00:00",
+  "generated_at_utc": "2026-11-30T04:14:31.224551+00:00",
   "events": [
     {
       "id": "f868089c0bf04ffe1ca525f5",
@@ -32,6 +32,16 @@
         "context": "Notícias próximas da sessão; relação causal não confirmada.",
         "related_news": [
           {
+            "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+            "published_at": "2026-11-29T07:25:02Z",
+            "url": "https://www.fool.com/investing/2026/11/29/oklo-wants-to-make-nuclear-fuel-for-other-companies-could-that-be-its-first-real-revenue/"
+          },
+          {
+            "title": "Does Oklo (OKLO) Stock Trade Below Fair Value After AI Power Deals?",
+            "published_at": "2026-11-29T07:08:44Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/does-oklo-oklo-stock-trade-070844629.html"
+          },
+          {
             "title": "Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)",
             "published_at": "2026-11-28T13:25:02Z",
             "url": "https://www.fool.com/investing/2026/11/28/could-usd5-000-in-nuscale-power-stock-set-you-up-for-life-hint-yes-but-there-s-a-catch/"
@@ -45,16 +55,6 @@
             "title": "NuScale Is Still Down 33% in a Month. Will SMR Stock Hit $2 or $5 First?",
             "published_at": "2026-11-27T17:10:27Z",
             "url": "https://247wallst.com/investing/2026/11/27/nuscale-is-still-down-33-in-a-month-will-smr-stock-hit-2-or-5-first/"
-          },
-          {
-            "title": "Should You Invest $2,000 in Oklo Right Now?",
-            "published_at": "2026-11-27T16:35:02Z",
-            "url": "https://www.fool.com/investing/2026/11/27/should-you-invest-2000-in-stock-right-now/"
-          },
-          {
-            "title": "NuScale Just Dropped 17% in a Week to a New 52-Week Low. Is It Time to Sell, or Load Up?",
-            "published_at": "2026-11-26T15:21:11Z",
-            "url": "https://www.tikr.com/blog/nuscale-just-dropped-17-in-a-week-to-a-new-52-week-low-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261126-g32xg4gv"
           }
         ]
       }

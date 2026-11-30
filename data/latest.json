@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T03:44:51.011272+00:00",
+  "generated_at_utc": "2026-11-30T04:14:31.222368+00:00",
   "stocks": {
     "NFLX": {
       "asof": "2026-11-27",
@@ -55,7 +55,7 @@
           "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-11-29T03:44:43.058793+00:00",
+          "detected_at": "2026-11-30T04:14:23.726605+00:00",
           "details": {
             "change_pct": 6.904761310067009,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
@@ -84,7 +84,7 @@
           "source_url": "https://finance.yahoo.com/quote/KULR/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-11-29T03:44:43.806913+00:00",
+          "detected_at": "2026-11-30T04:14:24.480305+00:00",
           "details": {
             "change_pct": 6.0150316635100065,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
@@ -113,11 +113,21 @@
           "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-11-29T03:44:44.306479+00:00",
+          "detected_at": "2026-11-30T04:14:25.188266+00:00",
           "details": {
             "change_pct": 7.087833162729962,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
+              {
+                "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+                "published_at": "2026-11-29T07:25:02Z",
+                "url": "https://www.fool.com/investing/2026/11/29/oklo-wants-to-make-nuclear-fuel-for-other-companies-could-that-be-its-first-real-revenue/"
+              },
+              {
+                "title": "Does Oklo (OKLO) Stock Trade Below Fair Value After AI Power Deals?",
+                "published_at": "2026-11-29T07:08:44Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/does-oklo-oklo-stock-trade-070844629.html"
+              },
               {
                 "title": "Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)",
                 "published_at": "2026-11-28T13:25:02Z",
@@ -132,16 +142,6 @@
                 "title": "NuScale Is Still Down 33% in a Month. Will SMR Stock Hit $2 or $5 First?",
                 "published_at": "2026-11-27T17:10:27Z",
                 "url": "https://247wallst.com/investing/2026/11/27/nuscale-is-still-down-33-in-a-month-will-smr-stock-hit-2-or-5-first/"
-              },
-              {
-                "title": "Should You Invest $2,000 in Oklo Right Now?",
-                "published_at": "2026-11-27T16:35:02Z",
-                "url": "https://www.fool.com/investing/2026/11/27/should-you-invest-2000-in-stock-right-now/"
-              },
-              {
-                "title": "NuScale Just Dropped 17% in a Week to a New 52-Week Low. Is It Time to Sell, or Load Up?",
-                "published_at": "2026-11-26T15:21:11Z",
-                "url": "https://www.tikr.com/blog/nuscale-just-dropped-17-in-a-week-to-a-new-52-week-low-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261126-g32xg4gv"
               }
             ]
           }
@@ -216,7 +216,7 @@
           "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-11-29T03:44:46.813019+00:00",
+          "detected_at": "2026-11-30T04:14:27.370861+00:00",
           "details": {
             "change_pct": 10.480823933381501,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
