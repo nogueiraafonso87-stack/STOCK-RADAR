@@ -1,6 +1,121 @@
 {
-  "generated_at_utc": "2026-11-30T04:14:31.224551+00:00",
+  "generated_at_utc": "2026-12-01T11:48:54.088542+00:00",
   "events": [
+    {
+      "id": "e0915fe147895598eabee8d5",
+      "ticker": "LULU",
+      "category": "movement",
+      "date": "2026-11-30",
+      "title": "Variação diária -6.43%",
+      "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-01T11:48:51.693144+00:00",
+      "details": {
+        "change_pct": -6.434593500767494,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+            "published_at": "2026-12-01T03:25:18Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-after-november-rout-be-lulu-ibrx-rbrk/cNPCxnfR98N"
+          },
+          {
+            "title": "Lululemon (LULU) Stock Falls Amid Market Uptick: What Investors Need to Know",
+            "published_at": "2026-11-30T21:45:03Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-lulu-stock-falls-amid-214503873.html"
+          },
+          {
+            "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+            "published_at": "2026-11-30T21:00:25Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O"
+          },
+          {
+            "title": "NKE, LULU Stock Drops Amid Weak Black Friday Store Foot Traffic",
+            "published_at": "2026-11-30T19:07:47Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/nke-lulu-stock-drops-amid-weak-black-friday-store-foot-traffic/cNR4805R989"
+          },
+          {
+            "title": "Black Friday recap: Nike, Lululemon, & more of retail's biggest winners and losers",
+            "published_at": "2026-11-30T16:00:00Z",
+            "url": "https://finance.yahoo.com/video/black-friday-recap-nike-lululemon--more-of-retails-biggest-winners-and-losers-183717687.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "befdce797d824ccb63e67908",
+      "ticker": "DECK",
+      "category": "volume",
+      "date": "2026-11-30",
+      "title": "Volume 5.73× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/DECK/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-01T11:48:53.913095+00:00",
+      "details": {
+        "relative_volume": 5.730841738290858,
+        "average_volume": 3272870.0
+      }
+    },
+    {
+      "id": "844cee73814f3598e1226e2d",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-11-30",
+      "title": "Variação diária +8.80%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-01T11:48:48.555779+00:00",
+      "details": {
+        "change_pct": 8.79733803784366,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "099f193566edb07597f731ea",
+      "ticker": "ASTS",
+      "category": "movement",
+      "date": "2026-11-30",
+      "title": "Variação diária +6.48%",
+      "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-01T11:48:50.630603+00:00",
+      "details": {
+        "change_pct": 6.480445982857441,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "SpaceX Won a $4.16 Billion No-Bid Pentagon Contract. Senators Want to Block the Next One",
+            "published_at": "2026-12-01T09:06:52Z",
+            "url": "https://www.tikr.com/blog/spacex-won-a-4-16-billion-no-bid-pentagon-contract-senators-want-to-block-the-next-one?ref=yahoofinance&tlnk=yf-261201-885jrw2r"
+          },
+          {
+            "title": "Why AST SpaceMobile Stock Just Popped",
+            "published_at": "2026-11-30T19:01:28Z",
+            "url": "https://www.fool.com/investing/2026/11/30/why-ast-spacemobile-stock-just-popped/"
+          },
+          {
+            "title": "AST SpaceMobile Gets an Upgrade With a Catch",
+            "published_at": "2026-11-30T18:36:29Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-gets-upgrade-catch-183629552.html"
+          },
+          {
+            "title": "Barclays upgrades ViaSat, AST SpaceMobile as spectrum drives sector value",
+            "published_at": "2026-11-30T18:21:46Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-upgrades-viasat-ast-spacemobile-182146630.html"
+          },
+          {
+            "title": "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind",
+            "published_at": "2026-11-30T17:45:01Z",
+            "url": "https://247wallst.com/investing/2026/11/30/rocket-lab-plummeted-27-this-year-it-will-double-according-to-this-analyst-others-close-behind/"
+          }
+        ]
+      }
+    },
     {
       "id": "f868089c0bf04ffe1ca525f5",
       "ticker": "AEVA",
