@@ -1,6 +1,102 @@
 {
-  "generated_at_utc": "2026-12-01T11:48:54.088542+00:00",
+  "generated_at_utc": "2026-12-02T18:14:25.470098+00:00",
   "events": [
+    {
+      "id": "954c7c7fe48f316e293a753f",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-01",
+      "title": "Variação diária +6.56%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-02T18:14:18.120459+00:00",
+      "details": {
+        "change_pct": 6.56192290362636,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
+            "published_at": "2026-12-02T15:36:17Z",
+            "url": "https://www.tikr.com/blog/oklo-soars-21-in-a-week-nuscale-up-9-1-as-nuclear-stocks-shrug-off-bofas-target-cuts-time-to-buy?ref=yahoofinance&tlnk=yf-261202-3r672hv5"
+          },
+          {
+            "title": "OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies",
+            "published_at": "2026-12-02T04:47:23Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/oklo-smr-stocks-slump-overnight-after-analyst-slashes-price-targets-on-the-nuclear-companies/cN5T3zeR9Ym"
+          },
+          {
+            "title": "Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?",
+            "published_at": "2026-12-02T04:44:52Z",
+            "url": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong?ref=yahoofinance&tlnk=yf-261202-6qjp4qpv"
+          },
+          {
+            "title": "Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor",
+            "published_at": "2026-12-02T00:15:18Z",
+            "url": "https://finance.yahoo.com/energy/articles/oklo-oklo-reaches-criticality-first-001518087.html"
+          },
+          {
+            "title": "Oklo price target halved by UBS as Aurora reactor timeline slips to 2029",
+            "published_at": "2026-12-01T20:40:00Z",
+            "url": "https://www.proactiveinvestors.com/companies/news/1102770/oklo-price-target-halved-by-ubs-as-aurora-reactor-timeline-slips-to-2029-1102770.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7c0360fb27c9eab542165f34",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-01",
+      "title": "Variação diária +8.82%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-02T18:14:17.227765+00:00",
+      "details": {
+        "change_pct": 8.823529669570252,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "758109410aabdf4b76af1754",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-01",
+      "title": "Variação diária +11.16%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-02T18:14:16.397273+00:00",
+      "details": {
+        "change_pct": 11.156593120191861,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Wall Street Analysts See an 116.39% Upside in Aeva Technologies (AEVA): Can the Stock Really Move This High?",
+            "published_at": "2026-12-02T13:55:02Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-116-135502640.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5c3c0a5a7feb0c8149b41488",
+      "ticker": "ADUR",
+      "category": "movement",
+      "date": "2026-12-01",
+      "title": "Variação diária +7.24%",
+      "source_url": "https://finance.yahoo.com/quote/ADUR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-02T18:14:21.291134+00:00",
+      "details": {
+        "change_pct": 7.24465143883628,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
     {
       "id": "e0915fe147895598eabee8d5",
       "ticker": "LULU",

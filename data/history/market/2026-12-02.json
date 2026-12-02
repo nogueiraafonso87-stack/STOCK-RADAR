@@ -1,0 +1,344 @@
+{
+  "generated_at_utc": "2026-12-02T18:14:25.467760+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-01",
+      "close": 61.02000045776367,
+      "change_pct": -0.9093883673913838,
+      "volume": 32293300,
+      "relative_volume_20d": 0.8275508075547745,
+      "ma20": 61.53599967956543,
+      "ma50": 65.50060028076172,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-01",
+      "close": 69.7300033569336,
+      "change_pct": -0.8672064440077953,
+      "volume": 7584000,
+      "relative_volume_20d": 1.0143390412195608,
+      "ma20": 71.58749980926514,
+      "ma50": 82.52520027160645,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-01",
+      "close": 35.36000061035156,
+      "change_pct": -1.3943111865303948,
+      "volume": 18572500,
+      "relative_volume_20d": 0.7149099871645317,
+      "ma20": 36.72680435180664,
+      "ma50": 36.24903831481934,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-01",
+      "close": 10.859999656677246,
+      "change_pct": 11.156593120191861,
+      "volume": 1502900,
+      "relative_volume_20d": 0.7524432250570754,
+      "ma20": 10.063999938964844,
+      "ma50": 11.415299987792968,
+      "alerts": [
+        {
+          "id": "758109410aabdf4b76af1754",
+          "ticker": "AEVA",
+          "category": "movement",
+          "date": "2026-12-01",
+          "title": "Variação diária +11.16%",
+          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-02T18:14:16.397273+00:00",
+          "details": {
+            "change_pct": 11.156593120191861,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Wall Street Analysts See an 116.39% Upside in Aeva Technologies (AEVA): Can the Stock Really Move This High?",
+                "published_at": "2026-12-02T13:55:02Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-116-135502640.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-01",
+      "close": 1.4800000190734863,
+      "change_pct": 8.823529669570252,
+      "volume": 591100,
+      "relative_volume_20d": 0.6410923841131428,
+      "ma20": 1.5680000007152557,
+      "ma50": 1.898800003528595,
+      "alerts": [
+        {
+          "id": "7c0360fb27c9eab542165f34",
+          "ticker": "KULR",
+          "category": "movement",
+          "date": "2026-12-01",
+          "title": "Variação diária +8.82%",
+          "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-02T18:14:17.227765+00:00",
+          "details": {
+            "change_pct": 8.823529669570252,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-01",
+      "close": 23.059999465942383,
+      "change_pct": 6.56192290362636,
+      "volume": 8385800,
+      "relative_volume_20d": 0.7758810521738326,
+      "ma20": 22.370000171661378,
+      "ma50": 28.193000144958496,
+      "alerts": [
+        {
+          "id": "954c7c7fe48f316e293a753f",
+          "ticker": "OKLO",
+          "category": "movement",
+          "date": "2026-12-01",
+          "title": "Variação diária +6.56%",
+          "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-02T18:14:18.120459+00:00",
+          "details": {
+            "change_pct": 6.56192290362636,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
+                "published_at": "2026-12-02T15:36:17Z",
+                "url": "https://www.tikr.com/blog/oklo-soars-21-in-a-week-nuscale-up-9-1-as-nuclear-stocks-shrug-off-bofas-target-cuts-time-to-buy?ref=yahoofinance&tlnk=yf-261202-3r672hv5"
+              },
+              {
+                "title": "OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies",
+                "published_at": "2026-12-02T04:47:23Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/oklo-smr-stocks-slump-overnight-after-analyst-slashes-price-targets-on-the-nuclear-companies/cN5T3zeR9Ym"
+              },
+              {
+                "title": "Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?",
+                "published_at": "2026-12-02T04:44:52Z",
+                "url": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong?ref=yahoofinance&tlnk=yf-261202-6qjp4qpv"
+              },
+              {
+                "title": "Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor",
+                "published_at": "2026-12-02T00:15:18Z",
+                "url": "https://finance.yahoo.com/energy/articles/oklo-oklo-reaches-criticality-first-001518087.html"
+              },
+              {
+                "title": "Oklo price target halved by UBS as Aurora reactor timeline slips to 2029",
+                "published_at": "2026-12-01T20:40:00Z",
+                "url": "https://www.proactiveinvestors.com/companies/news/1102770/oklo-price-target-halved-by-ubs-as-aurora-reactor-timeline-slips-to-2029-1102770.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-01",
+      "close": 17.459999084472656,
+      "change_pct": 2.2847064828401153,
+      "volume": 7684200,
+      "relative_volume_20d": 0.6079515043915916,
+      "ma20": 18.307499980926515,
+      "ma50": 20.5807999420166,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-01",
+      "close": 12.460000038146973,
+      "change_pct": 1.7973878361331908,
+      "volume": 25250900,
+      "relative_volume_20d": 0.8034961816199401,
+      "ma20": 12.452000093460082,
+      "ma50": 13.07200008392334,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-01",
+      "close": 65.47000122070312,
+      "change_pct": 1.4409672946751328,
+      "volume": 2038800,
+      "relative_volume_20d": 0.6682136395815307,
+      "ma20": 72.17150058746338,
+      "ma50": 78.69100028991699,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-01",
+      "close": 29.549999237060547,
+      "change_pct": 3.3578141984926146,
+      "volume": 15080000,
+      "relative_volume_20d": 0.7151172853996097,
+      "ma20": 30.017999935150147,
+      "ma50": 42.08160007476807,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-01",
+      "close": 43.79999923706055,
+      "change_pct": 4.08744612918841,
+      "volume": 11929900,
+      "relative_volume_20d": 0.7887385960864222,
+      "ma20": 46.1870002746582,
+      "ma50": 73.94740020751954,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-01",
+      "close": 9.029999732971191,
+      "change_pct": 7.24465143883628,
+      "volume": 391700,
+      "relative_volume_20d": 1.193043372319688,
+      "ma20": 9.14549994468689,
+      "ma50": 10.263600006103516,
+      "alerts": [
+        {
+          "id": "5c3c0a5a7feb0c8149b41488",
+          "ticker": "ADUR",
+          "category": "movement",
+          "date": "2026-12-01",
+          "title": "Variação diária +7.24%",
+          "source_url": "https://finance.yahoo.com/quote/ADUR/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-02T18:14:21.291134+00:00",
+          "details": {
+            "change_pct": 7.24465143883628,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-01",
+      "close": 103.88999938964844,
+      "change_pct": 2.8003185230772276,
+      "volume": 3298300,
+      "relative_volume_20d": 1.1940930714146074,
+      "ma20": 107.08199958801269,
+      "ma50": 102.29099990844726,
+      "alerts": [],
+      "technical_alerts": [
+        {
+          "type": "ma50_cross",
+          "message": "Cruzou a média móvel de 50 sessões para cima"
+        }
+      ],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-01",
+      "close": 13.850000381469727,
+      "change_pct": 2.744813440639149,
+      "volume": 47270800,
+      "relative_volume_20d": 0.9521969755416221,
+      "ma20": 14.79049997329712,
+      "ma50": 15.34769998550415,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-01",
+      "close": 65.95999908447266,
+      "change_pct": 0.18226420604001703,
+      "volume": 15820500,
+      "relative_volume_20d": 0.815749132584951,
+      "ma20": 67.73649940490722,
+      "ma50": 68.29119964599609,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-01",
+      "close": 67.05999755859375,
+      "change_pct": -1.6715534320530745,
+      "volume": 4266900,
+      "relative_volume_20d": 0.8468633862428612,
+      "ma20": 70.84696655273437,
+      "ma50": 72.12347305297851,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-01",
+      "close": 162.02999877929688,
+      "change_pct": 0.6835308230776826,
+      "volume": 1554300,
+      "relative_volume_20d": 1.3426279850214442,
+      "ma20": 158.70899810791016,
+      "ma50": 137.40219924926757,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-01",
+      "close": 59.63999938964844,
+      "change_pct": 0.811358254689587,
+      "volume": 8133000,
+      "relative_volume_20d": 0.8302622579294997,
+      "ma20": 58.20749988555908,
+      "ma50": 56.52449974060059,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-01",
+      "close": 81.66000366210938,
+      "change_pct": -2.109799263327161,
+      "volume": 4021300,
+      "relative_volume_20d": 0.9855547712879634,
+      "ma20": 84.82199974060059,
+      "ma50": 83.08099960327148,
+      "alerts": [],
+      "technical_alerts": [
+        {
+          "type": "ma50_cross",
+          "message": "Cruzou a média móvel de 50 sessões para baixo"
+        }
+      ],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}

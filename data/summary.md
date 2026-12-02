@@ -1,15 +1,15 @@
 # Resumo diário — STOCK-RADAR
 
-Data: 2026-12-01 (UTC)
+Data: 2026-12-02 (UTC)
 
-- **DECK · Volume anormal** (2026-11-30): Volume 5.73× a média das 20 sessões anteriores. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/DECK/history/)
-- **LULU · Movimentos relevantes** (2026-11-30): Variação diária -6.43%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/LULU/history/)
-- **AEVA · Movimentos relevantes** (2026-11-30): Variação diária +8.80%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/AEVA/history/)
-- **ASTS · Movimentos relevantes** (2026-11-30): Variação diária +6.48%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/ASTS/history/)
+- **AEVA · Movimentos relevantes** (2026-12-01): Variação diária +11.16%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/AEVA/history/)
+- **OKLO · Movimentos relevantes** (2026-12-01): Variação diária +6.56%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/OKLO/history/)
+- **KULR · Movimentos relevantes** (2026-12-01): Variação diária +8.82%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/KULR/history/)
+- **ADUR · Movimentos relevantes** (2026-12-01): Variação diária +7.24%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/ADUR/history/)
 
 ## Estado das fontes
 
-- market: consulta com dados; execução 2026-12-01T11:48:54.085517+00:00; falhas: 0.
-- sec: indisponível; execução 2026-12-01T11:48:54.291098+00:00; falhas: 1.
+- market: consulta com dados; execução 2026-12-02T18:14:25.467385+00:00; falhas: 0.
+- sec: indisponível; execução 2026-12-02T18:14:25.644734+00:00; falhas: 1.
 
 Guidance e consenso: N/D quando não há extração ou fonte validada. Documentos SEC classificados automaticamente exigem revisão. Notícias associadas não demonstram a causa de um movimento.
