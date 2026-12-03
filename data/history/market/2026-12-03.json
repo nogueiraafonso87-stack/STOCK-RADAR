@@ -1,0 +1,262 @@
+{
+  "generated_at_utc": "2026-12-03T22:07:15.207531+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-03",
+      "close": 59.779998779296875,
+      "change_pct": -0.6976777048500304,
+      "volume": 32852959,
+      "relative_volume_20d": 0.8549588023743594,
+      "ma20": 61.04449977874756,
+      "ma50": 65.02980018615723,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-03",
+      "close": 70.01000213623047,
+      "change_pct": 0.12872421287495328,
+      "volume": 6389236,
+      "relative_volume_20d": 0.8622293655918549,
+      "ma20": 70.73599987030029,
+      "ma50": 81.1846002960205,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-03",
+      "close": 36.06999969482422,
+      "change_pct": 1.7202499326027132,
+      "volume": 22461385,
+      "relative_volume_20d": 0.8758891666873017,
+      "ma20": 36.3994384765625,
+      "ma50": 36.25295013427734,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-03",
+      "close": 12.270000457763672,
+      "change_pct": 9.163707363163432,
+      "volume": 1360715,
+      "relative_volume_20d": 0.6953829879112933,
+      "ma20": 10.317999982833863,
+      "ma50": 11.272899990081788,
+      "alerts": [
+        {
+          "id": "629b458d89a370643684f12e",
+          "ticker": "AEVA",
+          "category": "movement",
+          "date": "2026-12-03",
+          "title": "Variação diária +9.16%",
+          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-03T22:07:06.635178+00:00",
+          "details": {
+            "change_pct": 9.163707363163432,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Wall Street Analysts See an 116.39% Upside in Aeva Technologies (AEVA): Can the Stock Really Move This High?",
+                "published_at": "2026-12-02T13:55:02Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-116-135502640.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [
+        {
+          "type": "ma50_cross",
+          "message": "Cruzou a média móvel de 50 sessões para cima"
+        }
+      ],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-03",
+      "close": 1.559999942779541,
+      "change_pct": -2.5000050291418274,
+      "volume": 567988,
+      "relative_volume_20d": 0.6079517053512654,
+      "ma20": 1.5625,
+      "ma50": 1.865,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-03",
+      "close": 22.719999313354492,
+      "change_pct": 0.17636246755068363,
+      "volume": 5898363,
+      "relative_volume_20d": 0.5594757869456095,
+      "ma20": 22.359500122070312,
+      "ma50": 27.51560012817383,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-03",
+      "close": 17.860000610351562,
+      "change_pct": 0.05602369001749263,
+      "volume": 14864911,
+      "relative_volume_20d": 1.2180963576119597,
+      "ma20": 17.935000038146974,
+      "ma50": 20.42379997253418,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-03",
+      "close": 12.210000038146973,
+      "change_pct": -0.5700301005404196,
+      "volume": 23188695,
+      "relative_volume_20d": 0.800672167411016,
+      "ma20": 12.309000062942506,
+      "ma50": 12.958600063323974,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-03",
+      "close": 65.54000091552734,
+      "change_pct": -0.7871581324313315,
+      "volume": 1659129,
+      "relative_volume_20d": 0.5372592195613209,
+      "ma20": 70.88150043487549,
+      "ma50": 77.67880027770997,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-03",
+      "close": 30.389999389648438,
+      "change_pct": 0.8629280986518939,
+      "volume": 11867976,
+      "relative_volume_20d": 0.5626283729681836,
+      "ma20": 29.405499839782713,
+      "ma50": 40.81860008239746,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-03",
+      "close": 43.72999954223633,
+      "change_pct": 1.6976733540379652,
+      "volume": 8190037,
+      "relative_volume_20d": 0.5498597326914976,
+      "ma20": 44.36150016784668,
+      "ma50": 71.52080024719238,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-03",
+      "close": 9.079999923706055,
+      "change_pct": -0.6020832380703056,
+      "volume": 121202,
+      "relative_volume_20d": 0.36987350656880846,
+      "ma20": 9.095749950408935,
+      "ma50": 10.120900001525879,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-03",
+      "close": 103.13999938964844,
+      "change_pct": -0.7410299733650372,
+      "volume": 2195800,
+      "relative_volume_20d": 0.7752449781898358,
+      "ma20": 106.48400001525879,
+      "ma50": 102.31179992675781,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-03",
+      "close": 13.479999542236328,
+      "change_pct": -2.1770696411340107,
+      "volume": 45633826,
+      "relative_volume_20d": 0.9346352135614993,
+      "ma20": 14.445999956130981,
+      "ma50": 15.218699989318848,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-03",
+      "close": 65.33999633789062,
+      "change_pct": -1.1946180981982635,
+      "volume": 18974579,
+      "relative_volume_20d": 0.9826693672763581,
+      "ma20": 67.4864990234375,
+      "ma50": 68.13439956665039,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-03",
+      "close": 66.55000305175781,
+      "change_pct": -1.070304187955995,
+      "volume": 2534187,
+      "relative_volume_20d": 0.5113794724745186,
+      "ma20": 70.06150016784667,
+      "ma50": 71.94606414794922,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-03",
+      "close": 164.61000061035156,
+      "change_pct": 0.7220265480347043,
+      "volume": 915282,
+      "relative_volume_20d": 0.7944742461330139,
+      "ma20": 159.4384979248047,
+      "ma50": 138.9789990234375,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-03",
+      "close": 58.029998779296875,
+      "change_pct": -1.627399342014857,
+      "volume": 8645889,
+      "relative_volume_20d": 0.8809346422876473,
+      "ma20": 58.13799991607666,
+      "ma50": 56.75689979553223,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-03",
+      "close": 80.9800033569336,
+      "change_pct": -0.577033282895334,
+      "volume": 3740710,
+      "relative_volume_20d": 0.9002283835785228,
+      "ma20": 84.28349990844727,
+      "ma50": 83.16119964599609,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}
