@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T03:56:31.879529+00:00",
+  "generated_at_utc": "2026-12-07T04:16:47.222859+00:00",
   "stocks": {
     "NFLX": {
       "asof": "2026-12-04",
@@ -55,7 +55,7 @@
           "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:24.592305+00:00",
+          "detected_at": "2026-12-07T04:16:41.134401+00:00",
           "details": {
             "change_pct": -11.817446689840871,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
@@ -100,7 +100,7 @@
           "source_url": "https://finance.yahoo.com/quote/KULR/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:25.227584+00:00",
+          "detected_at": "2026-12-07T04:16:41.595956+00:00",
           "details": {
             "change_pct": -12.179483652584988,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
@@ -129,11 +129,16 @@
           "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:25.982538+00:00",
+          "detected_at": "2026-12-07T04:16:42.141022+00:00",
           "details": {
             "change_pct": -13.028165378212886,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
+              {
+                "title": "Nuclear Stocks Are Rallying Again. If I Could Own Only 1 Through 2030, This Would Be It.",
+                "published_at": "2026-12-06T04:35:02Z",
+                "url": "https://www.fool.com/investing/2026/12/05/nuclear-stocks-are-rallying-again-if-i-could-own-only-1-through-2030-this-would-be-it/"
+              },
               {
                 "title": "Oklo vs. Constellation: Build New Reactors or Own Existing Ones? Which Nuclear Bet Is Safer?",
                 "published_at": "2026-12-05T22:41:02Z",
@@ -153,11 +158,6 @@
                 "title": "What Does Oklo (OKLO) Oklahoma Waste Pilot Mean For Its Nuclear Story?",
                 "published_at": "2026-12-05T01:15:28Z",
                 "url": "https://finance.yahoo.com/energy/articles/does-oklo-oklo-oklahoma-waste-011528055.html"
-              },
-              {
-                "title": "Oklo Is Down About 88% From Its High. Here’s What $5,000 Invested Today Could Be Worth by 2030.",
-                "published_at": "2026-12-04T21:50:01Z",
-                "url": "https://www.fool.com/investing/2026/12/04/oklo-is-down-about-88-from-its-high-here-s-what-usd5-000-invested-today-could-be-worth-by-2030/"
               }
             ]
           }
@@ -220,11 +220,16 @@
           "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:27.686742+00:00",
+          "detected_at": "2026-12-07T04:16:43.596528+00:00",
           "details": {
             "change_pct": -8.061858850926296,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
+              {
+                "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
+                "published_at": "2026-12-06T10:30:02Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html"
+              },
               {
                 "title": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
                 "published_at": "2026-12-05T23:35:02Z",
@@ -244,11 +249,6 @@
                 "title": "AST SpaceMobile (ASTS) Rebounds On Launch Updates, Is It Still A Bargain?",
                 "published_at": "2026-12-04T22:09:11Z",
                 "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-rebounds-launch-220911579.html"
-              },
-              {
-                "title": "Rocket Lab vs. AST SpaceMobile – Why This Analyst Says Buy One Space Stock, While Hold the Other",
-                "published_at": "2026-12-04T21:44:55Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-vs-ast-spacemobile-214455965.html"
               }
             ]
           }
@@ -275,7 +275,7 @@
           "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:28.341997+00:00",
+          "detected_at": "2026-12-07T04:16:44.325023+00:00",
           "details": {
             "change_pct": -10.244682344232247,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
@@ -330,7 +330,7 @@
           "source_url": "https://finance.yahoo.com/quote/ADUR/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-06T03:56:28.849080+00:00",
+          "detected_at": "2026-12-07T04:16:44.801073+00:00",
           "details": {
             "change_pct": -5.3964732955434584,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
