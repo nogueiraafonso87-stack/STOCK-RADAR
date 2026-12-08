@@ -1,0 +1,398 @@
+{
+  "generated_at_utc": "2026-12-08T08:12:20.473641+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-07",
+      "close": 58.97999954223633,
+      "change_pct": 1.7247326800538199,
+      "volume": 36452400,
+      "relative_volume_20d": 0.9827965312397505,
+      "ma20": 60.4439998626709,
+      "ma50": 64.51160011291503,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-07",
+      "close": 70.66000366210938,
+      "change_pct": 2.376133148084869,
+      "volume": 5402600,
+      "relative_volume_20d": 0.7675450591400103,
+      "ma20": 70.15199985504151,
+      "ma50": 79.9726001739502,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-07",
+      "close": 34.189998626708984,
+      "change_pct": -1.5831981150960184,
+      "volume": 20538300,
+      "relative_volume_20d": 0.8375144558641466,
+      "ma20": 35.98260917663574,
+      "ma50": 36.21296920776367,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-07",
+      "close": 9.989999771118164,
+      "change_pct": -7.6709791785214865,
+      "volume": 1385100,
+      "relative_volume_20d": 0.7774908784731968,
+      "ma20": 10.348999977111816,
+      "ma50": 11.06969997406006,
+      "alerts": [
+        {
+          "id": "17786dcbd8db5aa567f716de",
+          "ticker": "AEVA",
+          "category": "movement",
+          "date": "2026-12-07",
+          "title": "Variação diária -7.67%",
+          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-08T08:12:10.972086+00:00",
+          "details": {
+            "change_pct": -7.6709791785214865,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-07",
+      "close": 1.309999942779541,
+      "change_pct": -4.37956655328442,
+      "volume": 587100,
+      "relative_volume_20d": 0.6266109536845813,
+      "ma20": 1.5509999990463257,
+      "ma50": 1.819799997806549,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-07",
+      "close": 18.520000457763672,
+      "change_pct": -6.275302412728423,
+      "volume": 9470300,
+      "relative_volume_20d": 0.9760785867819234,
+      "ma20": 22.136000156402588,
+      "ma50": 26.754600105285643,
+      "alerts": [
+        {
+          "id": "36d1dcf6ddb9de4dfb5f0450",
+          "ticker": "OKLO",
+          "category": "movement",
+          "date": "2026-12-07",
+          "title": "Variação diária -6.28%",
+          "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-08T08:12:12.399141+00:00",
+          "details": {
+            "change_pct": -6.275302412728423,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+                "published_at": "2026-12-08T03:59:24Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW"
+              },
+              {
+                "title": "Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications",
+                "published_at": "2026-12-07T14:48:36Z",
+                "url": "https://investorshub.advfn.com/market-news/article/41363/oklo-signs-multi-year-americium-241-supply-agreements-with-zeno-power-for-lunar-applications"
+              },
+              {
+                "title": "Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights",
+                "published_at": "2026-12-07T14:00:26Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML"
+              },
+              {
+                "title": "Oklo (OKLO) Dropped, So What Is Driving Attention Now?",
+                "published_at": "2026-12-07T12:09:19Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-oklo-dropped-driving-attention-120919394.html"
+              },
+              {
+                "title": "Nuclear Stocks Are Rallying Again. If I Could Own Only 1 Through 2030, This Would Be It.",
+                "published_at": "2026-12-06T04:35:02Z",
+                "url": "https://www.fool.com/investing/2026/12/05/nuclear-stocks-are-rallying-again-if-i-could-own-only-1-through-2030-this-would-be-it/"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-07",
+      "close": 17.25,
+      "change_pct": -2.542377082161895,
+      "volume": 8576700,
+      "relative_volume_20d": 0.7626244909990357,
+      "ma20": 17.820000076293944,
+      "ma50": 20.278999977111816,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-07",
+      "close": 11.84000015258789,
+      "change_pct": -3.8180361576579336,
+      "volume": 25236100,
+      "relative_volume_20d": 0.9229516194745092,
+      "ma20": 12.171500110626221,
+      "ma50": 12.826400070190429,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-07",
+      "close": 63.81999969482422,
+      "change_pct": 2.1610348130963297,
+      "volume": 2123000,
+      "relative_volume_20d": 0.7225598290089222,
+      "ma20": 69.12850017547608,
+      "ma50": 76.69640022277832,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-07",
+      "close": 26.889999389648438,
+      "change_pct": -3.7580569947708975,
+      "volume": 10125400,
+      "relative_volume_20d": 0.5088134311389056,
+      "ma20": 29.02049970626831,
+      "ma50": 39.45780002593994,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-07",
+      "close": 35.45000076293945,
+      "change_pct": -9.6815267186256,
+      "volume": 8138700,
+      "relative_volume_20d": 0.5998416872542025,
+      "ma20": 43.24550018310547,
+      "ma50": 68.96620025634766,
+      "alerts": [
+        {
+          "id": "74cd1fb63e0626b6950c47e1",
+          "ticker": "AAOI",
+          "category": "movement",
+          "date": "2026-12-07",
+          "title": "Variação diária -9.68%",
+          "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-08T08:12:15.222774+00:00",
+          "details": {
+            "change_pct": -9.6815267186256,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
+                "published_at": "2026-12-07T18:53:28Z",
+                "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-applied-optoelectronics-shares-at-5-five-years-ago-just-watched-the-ai-selloff-send-it-down-9-heres-whats-left-of-his-34000-gain/"
+              },
+              {
+                "title": "Coherent Sinks 9% as Nvidia’s Missed Filing Hits AI Optics: Citi Flags “Governance and Compliance Overhang”",
+                "published_at": "2026-12-07T14:32:52Z",
+                "url": "https://www.tikr.com/blog/coherent-sinks-9-as-nvidias-missed-filing-hits-ai-optics-citi-flags-governance-and-compliance-overhang?ref=yahoofinance&tlnk=yf-261207-49993g23"
+              },
+              {
+                "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+                "published_at": "2026-12-05T14:05:36Z",
+                "url": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-07",
+      "close": 8.1899995803833,
+      "change_pct": -4.656583994170038,
+      "volume": 156400,
+      "relative_volume_20d": 0.5148208495860696,
+      "ma20": 8.950749921798707,
+      "ma50": 9.95269998550415,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-07",
+      "close": 96.88999938964844,
+      "change_pct": -5.5284694850991745,
+      "volume": 4139300,
+      "relative_volume_20d": 1.5456482084812184,
+      "ma20": 105.32849998474121,
+      "ma50": 102.24199981689453,
+      "alerts": [
+        {
+          "id": "79a074f3c96ee0c4e553f439",
+          "ticker": "LULU",
+          "category": "movement",
+          "date": "2026-12-07",
+          "title": "Variação diária -5.53%",
+          "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-08T08:12:16.461338+00:00",
+          "details": {
+            "change_pct": -5.5284694850991745,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Michael Burry Questions Lululemon’s Long-Term Prospects As LULU Heads Into Earnings: ‘Business Is In A Down Cycle’",
+                "published_at": "2026-12-08T06:22:05Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lululemon-lulu-stock-earnings-business-downturn-birk/cN50hggR9uF"
+              },
+              {
+                "title": "Lululemon Athletica (LULU) Faces Founder Pressure As Undervalued Case Gains Attention",
+                "published_at": "2026-12-08T06:10:27Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-faces-founder-061027387.html"
+              },
+              {
+                "title": "‘Not Raining Truly Deep Value’: Burry Flags ‘Extreme’ Valuations After Recalculating 64 Stocks",
+                "published_at": "2026-12-08T00:09:30Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/not-raining-truly-deep-value-burry-flags-extreme-valuations-after-recalculating-64-stocks/cN503icR9uT"
+              },
+              {
+                "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+                "published_at": "2026-12-07T22:06:23Z",
+                "url": "https://finance.yahoo.com/small-business/articles/judge-tosses-714k-lawsuit-against-220623855.html"
+              },
+              {
+                "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+                "published_at": "2026-12-07T21:22:38Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [
+        {
+          "type": "ma50_cross",
+          "message": "Cruzou a média móvel de 50 sessões para baixo"
+        }
+      ],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-07",
+      "close": 12.6899995803833,
+      "change_pct": -1.931993880270244,
+      "volume": 54918700,
+      "relative_volume_20d": 1.1558962522775926,
+      "ma20": 14.114999914169312,
+      "ma50": 15.063699989318847,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-07",
+      "close": 63.86000061035156,
+      "change_pct": -1.0842580153552217,
+      "volume": 21825800,
+      "relative_volume_20d": 1.230138153682445,
+      "ma20": 67.03899917602538,
+      "ma50": 67.92599945068359,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-07",
+      "close": 66.47000122070312,
+      "change_pct": 0.696862701993739,
+      "volume": 3894800,
+      "relative_volume_20d": 0.8750727392418942,
+      "ma20": 69.29500045776368,
+      "ma50": 71.71895919799805,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-07",
+      "close": 156.97999572753906,
+      "change_pct": -2.5513692369392826,
+      "volume": 854900,
+      "relative_volume_20d": 0.7906882104309061,
+      "ma20": 160.10249786376954,
+      "ma50": 140.348798828125,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-07",
+      "close": 57.84000015258789,
+      "change_pct": 0.5738164505060039,
+      "volume": 7589200,
+      "relative_volume_20d": 0.8107911762946249,
+      "ma20": 57.869496726989745,
+      "ma50": 56.779364318847655,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-07",
+      "close": 75.98999786376953,
+      "change_pct": -5.379155554913783,
+      "volume": 6347100,
+      "relative_volume_20d": 1.524118488920479,
+      "ma20": 83.37599983215333,
+      "ma50": 83.14019958496094,
+      "alerts": [
+        {
+          "id": "ad63fae05765554b026febcf",
+          "ticker": "DECK",
+          "category": "movement",
+          "date": "2026-12-07",
+          "title": "Variação diária -5.38%",
+          "source_url": "https://finance.yahoo.com/quote/DECK/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-08T08:12:19.910823+00:00",
+          "details": {
+            "change_pct": -5.379155554913783,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up?",
+                "published_at": "2026-12-05T08:24:05Z",
+                "url": "https://www.tikr.com/blog/nike-is-down-14-in-a-month-after-warning-of-a-challenging-year-financially-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-w9pwxwrr"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}

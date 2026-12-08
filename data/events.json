@@ -1,6 +1,160 @@
 {
-  "generated_at_utc": "2026-12-07T04:16:47.225912+00:00",
+  "generated_at_utc": "2026-12-08T08:12:20.486069+00:00",
   "events": [
+    {
+      "id": "ad63fae05765554b026febcf",
+      "ticker": "DECK",
+      "category": "movement",
+      "date": "2026-12-07",
+      "title": "Variação diária -5.38%",
+      "source_url": "https://finance.yahoo.com/quote/DECK/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-08T08:12:19.910823+00:00",
+      "details": {
+        "change_pct": -5.379155554913783,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up?",
+            "published_at": "2026-12-05T08:24:05Z",
+            "url": "https://www.tikr.com/blog/nike-is-down-14-in-a-month-after-warning-of-a-challenging-year-financially-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-w9pwxwrr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "79a074f3c96ee0c4e553f439",
+      "ticker": "LULU",
+      "category": "movement",
+      "date": "2026-12-07",
+      "title": "Variação diária -5.53%",
+      "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-08T08:12:16.461338+00:00",
+      "details": {
+        "change_pct": -5.5284694850991745,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Michael Burry Questions Lululemon’s Long-Term Prospects As LULU Heads Into Earnings: ‘Business Is In A Down Cycle’",
+            "published_at": "2026-12-08T06:22:05Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lululemon-lulu-stock-earnings-business-downturn-birk/cN50hggR9uF"
+          },
+          {
+            "title": "Lululemon Athletica (LULU) Faces Founder Pressure As Undervalued Case Gains Attention",
+            "published_at": "2026-12-08T06:10:27Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-faces-founder-061027387.html"
+          },
+          {
+            "title": "‘Not Raining Truly Deep Value’: Burry Flags ‘Extreme’ Valuations After Recalculating 64 Stocks",
+            "published_at": "2026-12-08T00:09:30Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/not-raining-truly-deep-value-burry-flags-extreme-valuations-after-recalculating-64-stocks/cN503icR9uT"
+          },
+          {
+            "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+            "published_at": "2026-12-07T22:06:23Z",
+            "url": "https://finance.yahoo.com/small-business/articles/judge-tosses-714k-lawsuit-against-220623855.html"
+          },
+          {
+            "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+            "published_at": "2026-12-07T21:22:38Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "74cd1fb63e0626b6950c47e1",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-07",
+      "title": "Variação diária -9.68%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-08T08:12:15.222774+00:00",
+      "details": {
+        "change_pct": -9.6815267186256,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
+            "published_at": "2026-12-07T18:53:28Z",
+            "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-applied-optoelectronics-shares-at-5-five-years-ago-just-watched-the-ai-selloff-send-it-down-9-heres-whats-left-of-his-34000-gain/"
+          },
+          {
+            "title": "Coherent Sinks 9% as Nvidia’s Missed Filing Hits AI Optics: Citi Flags “Governance and Compliance Overhang”",
+            "published_at": "2026-12-07T14:32:52Z",
+            "url": "https://www.tikr.com/blog/coherent-sinks-9-as-nvidias-missed-filing-hits-ai-optics-citi-flags-governance-and-compliance-overhang?ref=yahoofinance&tlnk=yf-261207-49993g23"
+          },
+          {
+            "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+            "published_at": "2026-12-05T14:05:36Z",
+            "url": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "36d1dcf6ddb9de4dfb5f0450",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-07",
+      "title": "Variação diária -6.28%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-08T08:12:12.399141+00:00",
+      "details": {
+        "change_pct": -6.275302412728423,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+            "published_at": "2026-12-08T03:59:24Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW"
+          },
+          {
+            "title": "Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications",
+            "published_at": "2026-12-07T14:48:36Z",
+            "url": "https://investorshub.advfn.com/market-news/article/41363/oklo-signs-multi-year-americium-241-supply-agreements-with-zeno-power-for-lunar-applications"
+          },
+          {
+            "title": "Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights",
+            "published_at": "2026-12-07T14:00:26Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML"
+          },
+          {
+            "title": "Oklo (OKLO) Dropped, So What Is Driving Attention Now?",
+            "published_at": "2026-12-07T12:09:19Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-oklo-dropped-driving-attention-120919394.html"
+          },
+          {
+            "title": "Nuclear Stocks Are Rallying Again. If I Could Own Only 1 Through 2030, This Would Be It.",
+            "published_at": "2026-12-06T04:35:02Z",
+            "url": "https://www.fool.com/investing/2026/12/05/nuclear-stocks-are-rallying-again-if-i-could-own-only-1-through-2030-this-would-be-it/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17786dcbd8db5aa567f716de",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-07",
+      "title": "Variação diária -7.67%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-08T08:12:10.972086+00:00",
+      "details": {
+        "change_pct": -7.6709791785214865,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
     {
       "id": "fca8821ff480cf1393ae9cbb",
       "ticker": "KULR",
