@@ -1,6 +1,53 @@
 {
-  "generated_at_utc": "2026-12-08T08:12:20.486069+00:00",
+  "generated_at_utc": "2026-12-09T07:41:46.146144+00:00",
   "events": [
+    {
+      "id": "ac0d18953c07a76117b5b19b",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-08",
+      "title": "Variação diária -5.01%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-09T07:41:41.243886+00:00",
+      "details": {
+        "change_pct": -5.005005119675154,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "843113e19c1f7ca47895b1fe",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-08",
+      "title": "Variação diária +5.34%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-09T07:41:41.763186+00:00",
+      "details": {
+        "change_pct": 5.343515687761191,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "2668cc9013c6c90342bfa6be",
+      "ticker": "LULU",
+      "category": "volume",
+      "date": "2026-12-08",
+      "title": "Volume 3.30× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-09T07:41:44.180271+00:00",
+      "details": {
+        "relative_volume": 3.2954366189103528,
+        "average_volume": 2789160.0
+      }
+    },
     {
       "id": "ad63fae05765554b026febcf",
       "ticker": "DECK",
