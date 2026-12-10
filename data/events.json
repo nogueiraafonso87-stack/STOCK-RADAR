@@ -1,6 +1,115 @@
 {
-  "generated_at_utc": "2026-12-09T07:41:46.146144+00:00",
+  "generated_at_utc": "2026-12-10T11:17:52.308089+00:00",
   "events": [
+    {
+      "id": "e6e1a04341630301d781dc04",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-09",
+      "title": "Variação diária +5.10%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-10T11:17:49.642888+00:00",
+      "details": {
+        "change_pct": 5.095818485162806,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Coherent And 2 High Growth Stocks To Watch",
+            "published_at": "2026-12-08T19:14:16Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-2-high-growth-stocks-191416337.html"
+          },
+          {
+            "title": "Coherent Just Gained 24% in a Month: Take Profits, or Buy More?",
+            "published_at": "2026-12-08T14:35:43Z",
+            "url": "https://www.tikr.com/blog/coherent-just-gained-24-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261208-qqq8w498"
+          },
+          {
+            "title": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
+            "published_at": "2026-12-07T18:53:28Z",
+            "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-applied-optoelectronics-shares-at-5-five-years-ago-just-watched-the-ai-selloff-send-it-down-9-heres-whats-left-of-his-34000-gain/"
+          },
+          {
+            "title": "Coherent Sinks 9% as Nvidia’s Missed Filing Hits AI Optics: Citi Flags “Governance and Compliance Overhang”",
+            "published_at": "2026-12-07T14:32:52Z",
+            "url": "https://www.tikr.com/blog/coherent-sinks-9-as-nvidias-missed-filing-hits-ai-optics-citi-flags-governance-and-compliance-overhang?ref=yahoofinance&tlnk=yf-261207-49993g23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bb237137f4f25a4e176b18ec",
+      "ticker": "RIVN",
+      "category": "movement",
+      "date": "2026-12-09",
+      "title": "Variação diária -8.70%",
+      "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-10T11:17:48.504384+00:00",
+      "details": {
+        "change_pct": -8.699321956901008,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+            "published_at": "2026-12-10T08:53:01Z",
+            "url": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/"
+          },
+          {
+            "title": "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
+            "published_at": "2026-12-10T04:29:52Z",
+            "url": "https://finance.yahoo.com/technology/ai/articles/rivian-rivn-unveils-driverless-rideshare-042952530.html"
+          },
+          {
+            "title": "Rivian Automotive Plans Driverless Uber Launch in 2028, Hands-Free Rollout Next Week",
+            "published_at": "2026-12-10T04:12:04Z",
+            "url": "https://www.marketbeat.com/instant-alerts/event-rivian-automotive-plans-driverless-uber-launch-in-2028-hands-free-rollout-next-week-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          },
+          {
+            "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says “It Does Everything”",
+            "published_at": "2026-12-10T03:06:52Z",
+            "url": "https://www.tikr.com/blog/rivian-sinks-9-after-ai-day-unveils-uber-robotaxi-ceo-says-it-does-everything?ref=yahoofinance&tlnk=yf-261209-5fvv4w4v"
+          },
+          {
+            "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+            "published_at": "2026-12-10T01:05:39Z",
+            "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a325bc9af626ed334e847f1e",
+      "ticker": "LULU",
+      "category": "volume",
+      "date": "2026-12-09",
+      "title": "Volume 3.92× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-10T11:17:50.398048+00:00",
+      "details": {
+        "relative_volume": 3.922793575008503,
+        "average_volume": 3116580.0
+      }
+    },
+    {
+      "id": "04f2930ae9d4715bd8dbd8c5",
+      "ticker": "RIVN",
+      "category": "volume",
+      "date": "2026-12-09",
+      "title": "Volume 2.17× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-10T11:17:48.504398+00:00",
+      "details": {
+        "relative_volume": 2.1727471721063254,
+        "average_volume": 27853770.0
+      }
+    },
     {
       "id": "ac0d18953c07a76117b5b19b",
       "ticker": "AEVA",
