@@ -1,6 +1,274 @@
 {
-  "generated_at_utc": "2026-12-10T11:17:52.308089+00:00",
+  "generated_at_utc": "2026-12-11T12:02:36.922510+00:00",
   "events": [
+    {
+      "id": "fc1989d3a54fd4bfd717ba4e",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -6.92%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:33.948250+00:00",
+      "details": {
+        "change_pct": -6.915184607336067,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+            "published_at": "2026-12-10T21:21:18Z",
+            "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9"
+          },
+          {
+            "title": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
+            "published_at": "2026-12-10T20:59:40Z",
+            "url": "https://www.tikr.com/blog/credo-sinks-8-as-cienas-earnings-miss-deepens-ai-networking-selloff-barclays-sees-endless-pessimism?ref=yahoofinance&tlnk=yf-261210-fjcvcvqx"
+          },
+          {
+            "title": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
+            "published_at": "2026-12-10T19:56:59Z",
+            "url": "https://247wallst.com/investing/2026/12/10/applied-optoelectronics-drops-6-and-is-down-33-in-a-month-as-ai-networking-stocks-get-swept-up-in-the-tech-selloff/"
+          },
+          {
+            "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
+            "published_at": "2026-12-10T15:51:47Z",
+            "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84"
+          },
+          {
+            "title": "How Much Applied Optoelectronics Stock Should You Own?",
+            "published_at": "2026-12-10T15:13:28Z",
+            "url": "https://www.trefis.com/stock/aaoi/articles/633685/how-much-applied-optoelectronics-stock-should-you-own/2026-12-10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f944c96eb5e3b37656edfa71",
+      "ticker": "ASTS",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -7.39%",
+      "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:33.518295+00:00",
+      "details": {
+        "change_pct": -7.392272531494459,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+            "published_at": "2026-12-11T04:17:55Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF"
+          },
+          {
+            "title": "AST SpaceMobile (ASTS) Stock Sees Fair Value Cut As Analysts Weigh Delays And Competition",
+            "published_at": "2026-12-10T23:16:20Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-sees-231620687.html"
+          },
+          {
+            "title": "Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Problem",
+            "published_at": "2026-12-10T20:10:54Z",
+            "url": "https://www.tikr.com/blog/musk-starships-100-tons-will-cost-less-than-a-rocket-built-for-half-a-ton-rocket-lab-has-a-problem?ref=yahoofinance&tlnk=yf-261210-h4xp75m6"
+          },
+          {
+            "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
+            "published_at": "2026-12-10T20:02:51Z",
+            "url": "https://247wallst.com/investing/2026/12/10/jefferies-sheila-kahyaoglu-has-a-210-target-on-spacex-the-stock-is-down-14-since-its-june-debut-and-her-case-rests-on-the-ai-buildout/"
+          },
+          {
+            "title": "AST SpaceMobile vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+            "published_at": "2026-12-10T18:15:01Z",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/10/ast-spacemobile-vs-intuitive-machines-which-space-infrastructure-stock-is-a-better-buy-for-2027/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d2afc6b4adb452f9307a7886",
+      "ticker": "LULU",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -5.48%",
+      "source_url": "https://finance.yahoo.com/quote/LULU/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:34.618488+00:00",
+      "details": {
+        "change_pct": -5.479726131993424,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Arc'teryx is eating Lululemon's lunch. Its CEO just explained why.",
+            "published_at": "2026-12-11T10:00:00Z",
+            "url": "https://finance.yahoo.com/markets/article/arcteryx-is-eating-lululemons-lunch-its-ceo-just-explained-why-100000217.html"
+          },
+          {
+            "title": "Lululemon Stocks Fall 4.43% to Cheapest Level Since 2018 After Guidance Cut",
+            "published_at": "2026-12-10T19:07:47Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-stocks-fall-4-43-190747831.html"
+          },
+          {
+            "title": "Company News for Dec 10, 2026",
+            "published_at": "2026-12-10T13:23:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-10-2026-132300586.html"
+          },
+          {
+            "title": "Can Arc'teryx succeed where Lululemon couldn't?",
+            "published_at": "2026-12-10T12:00:00Z",
+            "url": "https://finance.yahoo.com/video/arcteryx-succeed-where-lululemon-couldnt-120000314.html"
+          },
+          {
+            "title": "Is lululemon athletica Stock Underperforming the S&P 500?",
+            "published_at": "2026-12-10T11:52:41Z",
+            "url": "https://www.barchart.com/story/news/9222574/is-lululemon-athletica-stock-underperforming-the-s-p-500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3aad1255d51e04fb3cca4dd",
+      "ticker": "FIG",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -8.85%",
+      "source_url": "https://finance.yahoo.com/quote/FIG/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:32.232994+00:00",
+      "details": {
+        "change_pct": -8.851109744885965,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Figma vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+            "published_at": "2026-12-10T19:14:30Z",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/10/figma-vs-snowflake-which-stock-is-a-better-buy-for-2027/"
+          },
+          {
+            "title": "What Will Decide Figma Stock Over The Next Six Months?",
+            "published_at": "2026-12-10T16:50:25Z",
+            "url": "https://www.trefis.com/stock/fig/articles/633594/what-will-decide-figma-stock-over-the-next-six-months/2026-12-10"
+          },
+          {
+            "title": "Everyone Thinks Figma Is Eating Adobe—The $10.45B Cash-Flow Gap Tells Another Story",
+            "published_at": "2026-12-10T15:45:11Z",
+            "url": "https://247wallst.com/investing/2026/12/10/everyone-thinks-figma-is-eating-adobe-the-10-45b-cash-flow-gap-tells-another-story/"
+          },
+          {
+            "title": "Adobe Falls 2% on Weak FY27 Outlook as Bernstein Says Stock “Stuck With Few Possible Catalysts”",
+            "published_at": "2026-12-10T14:48:15Z",
+            "url": "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts?ref=yahoofinance&tlnk=yf-261210-3777pphm"
+          },
+          {
+            "title": "Figma vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027?",
+            "published_at": "2026-12-09T16:26:01Z",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/09/figma-vs-sentinelone-which-tech-stock-is-a-better-buy-for-2027/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "236d940a21588fe62e91f07e",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -6.60%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:31.775840+00:00",
+      "details": {
+        "change_pct": -6.598990325192277,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "As Oklo Signs a New Nuclear Battery Power Deal, Here’s How You Should Play OKLO Stock",
+            "published_at": "2026-12-10T22:53:14Z",
+            "url": "https://www.barchart.com/story/news/9235417/as-oklo-signs-a-new-nuclear-battery-power-deal-heres-how-you-should-play-oklo-stock"
+          },
+          {
+            "title": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
+            "published_at": "2026-12-10T21:40:59Z",
+            "url": "https://www.tikr.com/blog/oklo-sinks-7-as-hot-inflation-and-a-fed-hike-hit-rate-sensitive-nuclear-stocks?ref=yahoofinance&tlnk=yf-261210-qqp94ch2"
+          },
+          {
+            "title": "NuScale Sinks 8% on BofA Downgrade After Romania Loss: Northland Calls It “Disappointing, but Not Unexpected”",
+            "published_at": "2026-12-10T20:10:11Z",
+            "url": "https://www.tikr.com/blog/nuscale-sinks-8-on-bofa-downgrade-after-romania-loss-northland-calls-it-disappointing-but-not-unexpected?ref=yahoofinance&tlnk=yf-261210-xp4p2gqh"
+          },
+          {
+            "title": "Isotope Supply Deal Might Change The Case For Investing In Oklo Stock (OKLO)",
+            "published_at": "2026-12-10T16:11:14Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/isotope-supply-deal-might-change-161114570.html"
+          },
+          {
+            "title": "Could Fervo Energy Actually Climb 47%? Or Is UBS Totally Wrong?",
+            "published_at": "2026-12-10T15:08:46Z",
+            "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-40-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pmp4rw93"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ca1ee253b511939b7f92c26",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -6.06%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:31.251326+00:00",
+      "details": {
+        "change_pct": -6.060609070941537,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "0972097b2fdb6c33d6afccba",
+      "ticker": "SOFI",
+      "category": "movement",
+      "date": "2026-12-10",
+      "title": "Variação diária -5.10%",
+      "source_url": "https://finance.yahoo.com/quote/SOFI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-11T12:02:35.260352+00:00",
+      "details": {
+        "change_pct": -5.101277637417456,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
+            "published_at": "2026-12-11T08:50:45Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG"
+          },
+          {
+            "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
+            "published_at": "2026-12-11T03:49:45Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un"
+          },
+          {
+            "title": "Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
+            "published_at": "2026-12-10T22:17:12Z",
+            "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/does-extreme-fear-really-signal-a-bitcoin-bottom-history-says-otherwise/"
+          },
+          {
+            "title": "Bank of America Makes Surprising U-Turn on SoFi Stock",
+            "published_at": "2026-12-10T20:23:01Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-makes-surprising-u-202301564.html"
+          },
+          {
+            "title": "Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
+            "published_at": "2026-12-10T20:13:58Z",
+            "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/bitcoin-is-headed-for-its-first-back-to-back-losing-years-what-comes-next/"
+          }
+        ]
+      }
+    },
     {
       "id": "e6e1a04341630301d781dc04",
       "ticker": "AAOI",

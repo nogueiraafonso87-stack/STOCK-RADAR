@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-12-11T12:02:37.267230+00:00",
+  "event_ids": [
+    "fc1989d3a54fd4bfd717ba4e",
+    "f944c96eb5e3b37656edfa71",
+    "d2afc6b4adb452f9307a7886",
+    "b3aad1255d51e04fb3cca4dd",
+    "236d940a21588fe62e91f07e",
+    "1ca1ee253b511939b7f92c26",
+    "0972097b2fdb6c33d6afccba"
+  ],
+  "summary": "# Resumo diário — STOCK-RADAR\n\nData: 2026-12-11 (UTC)\n\n- **AAOI · Movimentos relevantes** (2026-12-10): Variação diária -6.92%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/AAOI/history/)\n- **ASTS · Movimentos relevantes** (2026-12-10): Variação diária -7.39%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/ASTS/history/)\n- **LULU · Movimentos relevantes** (2026-12-10): Variação diária -5.48%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/LULU/history/)\n- **FIG · Movimentos relevantes** (2026-12-10): Variação diária -8.85%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/FIG/history/)\n- **OKLO · Movimentos relevantes** (2026-12-10): Variação diária -6.60%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/OKLO/history/)\n- **KULR · Movimentos relevantes** (2026-12-10): Variação diária -6.06%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/KULR/history/)\n- **SOFI · Movimentos relevantes** (2026-12-10): Variação diária -5.10%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/SOFI/history/)\n\n## Estado das fontes\n\n- market: consulta com dados; execução 2026-12-11T12:02:36.918864+00:00; falhas: 0.\n- sec: indisponível; execução 2026-12-11T12:02:37.161188+00:00; falhas: 1.\n\nGuidance e consenso: N/D quando não há extração ou fonte validada. Documentos SEC classificados automaticamente exigem revisão. Notícias associadas não demonstram a causa de um movimento.\n"
+}
