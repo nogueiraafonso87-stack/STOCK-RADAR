@@ -1,0 +1,380 @@
+{
+  "generated_at_utc": "2026-12-12T12:20:07.325458+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-11",
+      "close": 61.88999938964844,
+      "change_pct": 3.1671906284737483,
+      "volume": 60746100,
+      "relative_volume_20d": 1.636090459660509,
+      "ma20": 59.785999870300294,
+      "ma50": 63.797999954223634,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-11",
+      "close": 73.30000305175781,
+      "change_pct": 5.497984326799843,
+      "volume": 5690400,
+      "relative_volume_20d": 1.0202667388632445,
+      "ma20": 69.44650058746338,
+      "ma50": 77.95260032653809,
+      "alerts": [
+        {
+          "id": "a82e6645d45d62272ef2252c",
+          "ticker": "SE",
+          "category": "movement",
+          "date": "2026-12-11",
+          "title": "Variação diária +5.50%",
+          "source_url": "https://finance.yahoo.com/quote/SE/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-12T12:19:56.908566+00:00",
+          "details": {
+            "change_pct": 5.497984326799843,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350",
+                "published_at": "2026-12-11T20:52:38Z",
+                "url": "https://www.tikr.com/blog/mercadolibre-is-38-below-its-january-high-morgan-stanley-still-sees-2350?ref=yahoofinance&tlnk=yf-261211-m3mhrcf3"
+              },
+              {
+                "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading",
+                "published_at": "2026-12-11T15:39:27Z",
+                "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153927373.html"
+              },
+              {
+                "title": "MELI Stock Trades at a Premium: Is Now a Good Time to Invest?",
+                "published_at": "2026-12-11T13:42:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/meli-stock-trades-premium-now-134200684.html"
+              },
+              {
+                "title": "MercadoLibre Plummets 30% in 2026: Here’s Why One Canadian Bank Predicts 60% Gains Moving Forward",
+                "published_at": "2026-12-11T12:15:19Z",
+                "url": "https://247wallst.com/investing/2026/12/11/mercadolibre-plummets-30-in-2026-heres-why-one-canadian-bank-predicts-60-gains-moving-forward/"
+              },
+              {
+                "title": "MercadoLibre Trades at 33x Forward Earnings. Is It a Buy Before 2027?",
+                "published_at": "2026-12-09T19:22:17Z",
+                "url": "https://www.tikr.com/blog/mercadolibre-trades-at-33x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-g8xhxr56"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-11",
+      "close": 34.15999984741211,
+      "change_pct": 0.2053379129096422,
+      "volume": 17300500,
+      "relative_volume_20d": 0.6859396933700294,
+      "ma20": 35.232506942749026,
+      "ma50": 36.147249145507814,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-11",
+      "close": 9.520000457763672,
+      "change_pct": 0.7407476181100492,
+      "volume": 1402800,
+      "relative_volume_20d": 0.8793826518138678,
+      "ma20": 9.805999946594238,
+      "ma50": 10.705299968719482,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-11",
+      "close": 1.190000057220459,
+      "change_pct": -4.032254188043427,
+      "volume": 760900,
+      "relative_volume_20d": 1.091341982028499,
+      "ma20": 1.4325000047683716,
+      "ma50": 1.7212000012397766,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-11",
+      "close": 18.1299991607666,
+      "change_pct": -1.4673938226159478,
+      "volume": 7620100,
+      "relative_volume_20d": 0.9400799427570382,
+      "ma20": 20.789500045776368,
+      "ma50": 25.313200073242186,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-11",
+      "close": 15.579999923706055,
+      "change_pct": 0.1929243254226165,
+      "volume": 14088300,
+      "relative_volume_20d": 1.20593659466268,
+      "ma20": 17.314500188827516,
+      "ma50": 19.9239999961853,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-11",
+      "close": 11.979999542236328,
+      "change_pct": 8.810166150677755,
+      "volume": 41227900,
+      "relative_volume_20d": 1.3463756305027905,
+      "ma20": 11.751000118255615,
+      "ma50": 12.550000076293946,
+      "alerts": [
+        {
+          "id": "92f89b346ef0adf56e480db4",
+          "ticker": "RIVN",
+          "category": "movement",
+          "date": "2026-12-11",
+          "title": "Variação diária +8.81%",
+          "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-12T12:20:00.502387+00:00",
+          "details": {
+            "change_pct": 8.810166150677755,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+                "published_at": "2026-12-12T09:51:00Z",
+                "url": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2"
+              },
+              {
+                "title": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+                "published_at": "2026-12-12T04:30:05Z",
+                "url": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html"
+              },
+              {
+                "title": "Rivian Automotive (RIVN) Gets Double Win From Analysts, Investors",
+                "published_at": "2026-12-12T02:32:48Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-automotive-rivn-gets-double-023248169.html"
+              },
+              {
+                "title": "What Rivian Automotive Doubters Saw Before The Drop",
+                "published_at": "2026-12-12T00:13:38Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-automotive-doubters-saw-drop-001338206.html"
+              },
+              {
+                "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+                "published_at": "2026-12-12T00:09:58Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-11",
+      "close": 65.83999633789062,
+      "change_pct": 6.935190294349414,
+      "volume": 4185500,
+      "relative_volume_20d": 1.3963093131212376,
+      "ma20": 65.93099994659424,
+      "ma50": 74.85720008850097,
+      "alerts": [
+        {
+          "id": "1f09b4aa0924fb30768f1cf6",
+          "ticker": "BIDU",
+          "category": "movement",
+          "date": "2026-12-11",
+          "title": "Variação diária +6.94%",
+          "source_url": "https://finance.yahoo.com/quote/BIDU/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-12T12:20:01.316854+00:00",
+          "details": {
+            "change_pct": 6.935190294349414,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Caught Out By Baidu's 59% Fall? Here's What The Bears Saw",
+                "published_at": "2026-12-11T21:12:10Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/caught-baidus-59-fall-heres-211210116.html"
+              },
+              {
+                "title": "Baidu (BIDU) Starts Its Dividend Era Following Its First Payout While Valuation Stays In Focus",
+                "published_at": "2026-12-11T18:21:59Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/baidu-bidu-starts-dividend-era-182159664.html"
+              },
+              {
+                "title": "Baidu Stock Gets First Cash Dividend As AI Spending And Shareholder Returns Collide",
+                "published_at": "2026-12-11T17:12:23Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/baidu-stock-gets-first-cash-171223545.html"
+              },
+              {
+                "title": "Baidu (BIDU) Stock May Be Reasonable Despite Its First Cash Dividend",
+                "published_at": "2026-12-11T10:17:03Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/baidu-bidu-stock-may-reasonable-101703919.html"
+              },
+              {
+                "title": "Alibaba vs. Baidu: which China AI stock offers better risk-adjusted returns",
+                "published_at": "2026-12-10T13:50:49Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-vs-baidu-china-ai-135049701.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-11",
+      "close": 23.90999984741211,
+      "change_pct": -4.091457863126891,
+      "volume": 11061100,
+      "relative_volume_20d": 0.6557238076691307,
+      "ma20": 27.08249988555908,
+      "ma50": 36.790599975585934,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-11",
+      "close": 34.9900016784668,
+      "change_pct": 1.5380226583724843,
+      "volume": 6659700,
+      "relative_volume_20d": 0.5679628914195363,
+      "ma20": 39.87375030517578,
+      "ma50": 63.71870025634766,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-11",
+      "close": 7.369999885559082,
+      "change_pct": -5.02577747190286,
+      "volume": 200000,
+      "relative_volume_20d": 0.730660334277103,
+      "ma20": 8.423749923706055,
+      "ma50": 9.595099983215333,
+      "alerts": [
+        {
+          "id": "e18018957ccf0c59129fb0cd",
+          "ticker": "ADUR",
+          "category": "movement",
+          "date": "2026-12-11",
+          "title": "Variação diária -5.03%",
+          "source_url": "https://finance.yahoo.com/quote/ADUR/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-12T12:20:03.125119+00:00",
+          "details": {
+            "change_pct": -5.02577747190286,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-11",
+      "close": 95.68000030517578,
+      "change_pct": 1.5926948345078351,
+      "volume": 4810800,
+      "relative_volume_20d": 1.2757747849642722,
+      "ma20": 102.86900024414062,
+      "ma50": 102.16439971923828,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-11",
+      "close": 12.739999771118164,
+      "change_pct": 0.7114636782759698,
+      "volume": 62392200,
+      "relative_volume_20d": 1.1966793749829179,
+      "ma20": 13.45399980545044,
+      "ma50": 14.831699962615966,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-11",
+      "close": 60.369998931884766,
+      "change_pct": -0.297275487107862,
+      "volume": 32584900,
+      "relative_volume_20d": 1.7027248122280942,
+      "ma20": 65.23149890899658,
+      "ma50": 67.3451993560791,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-11",
+      "close": 62.470001220703125,
+      "change_pct": -1.3423854678106917,
+      "volume": 3483500,
+      "relative_volume_20d": 0.8733323388684913,
+      "ma20": 67.73300056457519,
+      "ma50": 71.17765411376953,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-11",
+      "close": 153.75999450683594,
+      "change_pct": 0.05856467688096778,
+      "volume": 866500,
+      "relative_volume_20d": 0.824084377110141,
+      "ma20": 159.3314971923828,
+      "ma50": 143.14459869384766,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-11",
+      "close": 55.4900016784668,
+      "change_pct": 1.7045459709813082,
+      "volume": 8226400,
+      "relative_volume_20d": 0.8463805512729301,
+      "ma20": 57.26603889465332,
+      "ma50": 56.9938786315918,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-11",
+      "close": 75.66000366210938,
+      "change_pct": 1.3801506721135892,
+      "volume": 4316500,
+      "relative_volume_20d": 0.9644991039867006,
+      "ma20": 80.94249992370605,
+      "ma50": 82.9543995666504,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}

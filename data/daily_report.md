@@ -1,27 +1,27 @@
 # STOCK-RADAR — Monitorização diária
 
-Execução UTC: 2026-12-11T12:02:36.928858+00:00
+Execução UTC: 2026-12-12T12:20:07.333281+00:00
 
 Dados de fecho Yahoo Finance; podem sofrer atrasos ou revisões.
 
 | Ação | Sessão | Fecho | Variação | Volume relativo | Estado |
 |---|---|---:|---:|---:|---|
-| NFLX | 2026-12-10 | 59.99 | +0.08% | 0.97× | Recolhido |
-| SE | 2026-12-10 | 69.48 | -4.80% | 0.80× | Recolhido |
-| NKE | 2026-12-10 | 34.09 | -3.29% | 1.07× | Recolhido |
-| AEVA | 2026-12-10 | 9.45 | -4.45% | 0.74× | Recolhido |
-| KULR | 2026-12-10 | 1.24 | -6.06% | 0.82× | Recolhido |
-| OKLO | 2026-12-10 | 18.40 | -6.60% | 0.88× | Recolhido |
-| FIG | 2026-12-10 | 15.55 | -8.85% | 1.76× | Recolhido |
-| RIVN | 2026-12-10 | 11.01 | +1.85% | 1.41× | Recolhido |
-| BIDU | 2026-12-10 | 61.57 | -3.95% | 1.18× | Recolhido |
-| ASTS | 2026-12-10 | 24.93 | -7.39% | 0.72× | Recolhido |
-| AAOI | 2026-12-10 | 34.46 | -6.92% | 0.62× | Recolhido |
-| ADUR | 2026-12-10 | 7.76 | -4.55% | 0.54× | Recolhido |
-| LULU | 2026-12-10 | 94.18 | -5.48% | 1.59× | Recolhido |
-| SOFI | 2026-12-10 | 12.65 | -5.10% | 1.24× | Recolhido |
-| UBER | 2026-12-10 | 60.55 | -1.66% | 1.22× | Recolhido |
-| SYF | 2026-12-10 | 63.32 | -3.65% | 0.83× | Recolhido |
-| CROX | 2026-12-10 | 153.67 | -1.85% | 1.24× | Recolhido |
-| PYPL | 2026-12-10 | 54.56 | -3.96% | 1.16× | Recolhido |
-| DECK | 2026-12-10 | 74.63 | -4.83% | 0.95× | Recolhido |
+| NFLX | 2026-12-11 | 61.89 | +3.17% | 1.64× | Recolhido |
+| SE | 2026-12-11 | 73.30 | +5.50% | 1.02× | Recolhido |
+| NKE | 2026-12-11 | 34.16 | +0.21% | 0.69× | Recolhido |
+| AEVA | 2026-12-11 | 9.52 | +0.74% | 0.88× | Recolhido |
+| KULR | 2026-12-11 | 1.19 | -4.03% | 1.09× | Recolhido |
+| OKLO | 2026-12-11 | 18.13 | -1.47% | 0.94× | Recolhido |
+| FIG | 2026-12-11 | 15.58 | +0.19% | 1.21× | Recolhido |
+| RIVN | 2026-12-11 | 11.98 | +8.81% | 1.35× | Recolhido |
+| BIDU | 2026-12-11 | 65.84 | +6.94% | 1.40× | Recolhido |
+| ASTS | 2026-12-11 | 23.91 | -4.09% | 0.66× | Recolhido |
+| AAOI | 2026-12-11 | 34.99 | +1.54% | 0.57× | Recolhido |
+| ADUR | 2026-12-11 | 7.37 | -5.03% | 0.73× | Recolhido |
+| LULU | 2026-12-11 | 95.68 | +1.59% | 1.28× | Recolhido |
+| SOFI | 2026-12-11 | 12.74 | +0.71% | 1.20× | Recolhido |
+| UBER | 2026-12-11 | 60.37 | -0.30% | 1.70× | Recolhido |
+| SYF | 2026-12-11 | 62.47 | -1.34% | 0.87× | Recolhido |
+| CROX | 2026-12-11 | 153.76 | +0.06% | 0.82× | Recolhido |
+| PYPL | 2026-12-11 | 55.49 | +1.70% | 0.85× | Recolhido |
+| DECK | 2026-12-11 | 75.66 | +1.38% | 0.96× | Recolhido |
