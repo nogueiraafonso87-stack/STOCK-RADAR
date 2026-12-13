@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T12:20:07.328000+00:00",
+  "generated_at_utc": "2026-12-13T09:59:59.088365+00:00",
   "events": [
     {
       "id": "e18018957ccf0c59129fb0cd",
@@ -74,6 +74,11 @@
         "context": "Notícias próximas da sessão; relação causal não confirmada.",
         "related_news": [
           {
+            "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+            "published_at": "2026-12-12T18:06:17Z",
+            "url": "https://finance.yahoo.com/technology/articles/rivian-adventurous-spirit-survive-robotaxi-180617408.html"
+          },
+          {
             "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
             "published_at": "2026-12-12T09:51:00Z",
             "url": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2"
@@ -92,11 +97,6 @@
             "title": "What Rivian Automotive Doubters Saw Before The Drop",
             "published_at": "2026-12-12T00:13:38Z",
             "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-automotive-doubters-saw-drop-001338206.html"
-          },
-          {
-            "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
-            "published_at": "2026-12-12T00:09:58Z",
-            "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT"
           }
         ]
       }
