@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T09:59:59.080210+00:00",
+  "generated_at_utc": "2026-12-14T10:45:00.009920+00:00",
   "stocks": {
     "NFLX": {
       "asof": "2026-12-11",
@@ -31,7 +31,7 @@
           "source_url": "https://finance.yahoo.com/quote/SE/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-13T09:59:48.964818+00:00",
+          "detected_at": "2026-12-14T10:44:54.323669+00:00",
           "details": {
             "change_pct": 5.497984326799843,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
@@ -146,7 +146,7 @@
           "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-13T09:59:52.412885+00:00",
+          "detected_at": "2026-12-14T10:44:56.172078+00:00",
           "details": {
             "change_pct": 8.810166150677755,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
@@ -201,7 +201,7 @@
           "source_url": "https://finance.yahoo.com/quote/BIDU/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-13T09:59:53.001947+00:00",
+          "detected_at": "2026-12-14T10:44:56.603717+00:00",
           "details": {
             "change_pct": 6.935190294349414,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
@@ -280,7 +280,7 @@
           "source_url": "https://finance.yahoo.com/quote/ADUR/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-13T09:59:54.757815+00:00",
+          "detected_at": "2026-12-14T10:44:57.571203+00:00",
           "details": {
             "change_pct": -5.02577747190286,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
