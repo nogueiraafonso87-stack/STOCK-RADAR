@@ -1,0 +1,9 @@
+{
+  "generated_at_utc": "2026-12-15T16:49:21.899415+00:00",
+  "event_ids": [
+    "7154e0457e01a0c826505d72",
+    "664d278afdee6983c106a591",
+    "397ae641519546755fbb08fc"
+  ],
+  "summary": "# Resumo diário — STOCK-RADAR\n\nData: 2026-12-15 (UTC)\n\n- **AAOI · Movimentos relevantes** (2026-12-14): Variação diária -5.77%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/AAOI/history/)\n- **CROX · Movimentos relevantes** (2026-12-14): Variação diária -5.10%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/CROX/history/)\n- **AEVA · Movimentos relevantes** (2026-12-14): Variação diária -5.46%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/AEVA/history/)\n\n## Estado das fontes\n\n- market: consulta com dados; execução 2026-12-15T16:49:21.659072+00:00; falhas: 0.\n- sec: indisponível; execução 2026-12-15T16:49:21.825673+00:00; falhas: 1.\n\nGuidance e consenso: N/D quando não há extração ou fonte validada. Documentos SEC classificados automaticamente exigem revisão. Notícias associadas não demonstram a causa de um movimento.\n"
+}

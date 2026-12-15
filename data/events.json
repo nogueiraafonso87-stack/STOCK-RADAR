@@ -1,6 +1,102 @@
 {
-  "generated_at_utc": "2026-12-14T10:45:00.013105+00:00",
+  "generated_at_utc": "2026-12-15T16:49:21.661389+00:00",
   "events": [
+    {
+      "id": "7154e0457e01a0c826505d72",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-14",
+      "title": "Variação diária -5.77%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-15T16:49:19.397052+00:00",
+      "details": {
+        "change_pct": -5.773079053628061,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
+            "published_at": "2026-12-15T16:03:00Z",
+            "url": "https://www.barrons.com/articles/applied-optoelectronics-stock-oracle-earnings-ai-e096d773?siteid=yhoof2&yptr=yahoo"
+          },
+          {
+            "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler’s David O’Connor Saying the Stock ‘Discounts Too Much’ at Current Levels",
+            "published_at": "2026-12-15T15:41:44Z",
+            "url": "https://247wallst.com/investing/2026/12/15/applied-optoelectronics-sinks-8-despite-piper-sandlers-david-oconnor-saying-the-stock-discounts-too-much-at-current-levels/"
+          },
+          {
+            "title": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
+            "published_at": "2026-12-14T15:53:52Z",
+            "url": "https://www.tikr.com/blog/marvell-lumentum-merger-10-billion-synergies-mrvl-stock?ref=yahoofinance&tlnk=yf-261214-pp6m93p7"
+          },
+          {
+            "title": "Lumentum Soars 6% as BofA Upgrades Acquirer Marvell, Says Its Drop “Overcompensates for Financial/Integration Risks”",
+            "published_at": "2026-12-14T15:30:06Z",
+            "url": "https://www.tikr.com/blog/lumentum-soars-6-as-bofa-upgrades-acquirer-marvell-says-its-drop-overcompensates-for-financial-integration-risks?ref=yahoofinance&tlnk=yf-261214-83pj3xp5"
+          },
+          {
+            "title": "Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?",
+            "published_at": "2026-12-12T14:11:17Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/did-factory-delays-just-shift-141117693.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "664d278afdee6983c106a591",
+      "ticker": "CROX",
+      "category": "movement",
+      "date": "2026-12-14",
+      "title": "Variação diária -5.10%",
+      "source_url": "https://finance.yahoo.com/quote/CROX/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-15T16:49:20.841809+00:00",
+      "details": {
+        "change_pct": -5.098853159455641,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Birkenstock Sinks 31% in a Month as It Returns to “Relative Scarcity” in the U.S. Time to Buy?",
+            "published_at": "2026-12-14T18:59:25Z",
+            "url": "https://www.tikr.com/blog/birkenstock-sinks-31-in-a-month-as-it-returns-to-relative-scarcity-in-the-u-s-time-to-buy?ref=yahoofinance&tlnk=yf-261214-x59chhwr"
+          },
+          {
+            "title": "Crocs Faces Rising Input Costs: Can Pricing Protect Profitability?",
+            "published_at": "2026-12-14T16:05:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/crocs-faces-rising-input-costs-160500200.html"
+          },
+          {
+            "title": "Crocs Says Its Clogs Contain 25% ‘Bio-Circular’ Material. A Lab Disagrees.",
+            "published_at": "2026-12-14T00:00:00Z",
+            "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-green-claims-mass-balance-1239492854/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "397ae641519546755fbb08fc",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-14",
+      "title": "Variação diária -5.46%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-15T16:49:17.656700+00:00",
+      "details": {
+        "change_pct": -5.4621894197453,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "3 Top Auto Picks for 2027 as the Industry Dynamics Evolve",
+            "published_at": "2026-12-15T14:17:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-auto-picks-2027-141700695.html"
+          }
+        ]
+      }
+    },
     {
       "id": "e18018957ccf0c59129fb0cd",
       "ticker": "ADUR",
