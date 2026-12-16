@@ -1,0 +1,348 @@
+{
+  "generated_at_utc": "2026-12-16T10:12:52.731605+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-14",
+      "close": 59.40999984741211,
+      "change_pct": -4.0071086875000494,
+      "volume": 47027900,
+      "relative_volume_20d": 1.2185733064300686,
+      "ma20": 59.648999786376955,
+      "ma50": 63.645,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-14",
+      "close": 73.33999633789062,
+      "change_pct": 0.05456109750032745,
+      "volume": 3756100,
+      "relative_volume_20d": 0.678338620296702,
+      "ma20": 69.34550037384034,
+      "ma50": 77.51560020446777,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-14",
+      "close": 34.52000045776367,
+      "change_pct": 1.053865960069178,
+      "volume": 21251500,
+      "relative_volume_20d": 0.8447151493639148,
+      "ma20": 35.080479049682616,
+      "ma50": 36.16790657043457,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-14",
+      "close": 9.0,
+      "change_pct": -5.4621894197453,
+      "volume": 1353800,
+      "relative_volume_20d": 0.8410524026962383,
+      "ma20": 9.726999950408935,
+      "ma50": 10.590099964141846,
+      "alerts": [
+        {
+          "id": "397ae641519546755fbb08fc",
+          "ticker": "AEVA",
+          "category": "movement",
+          "date": "2026-12-14",
+          "title": "Variação diária -5.46%",
+          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-16T10:12:48.863032+00:00",
+          "details": {
+            "change_pct": -5.4621894197453,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Can Stellantis' Maserati Push and Brampton Deal Support Growth?",
+                "published_at": "2026-12-15T17:08:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-maserati-push-brampton-deal-170800416.html"
+              },
+              {
+                "title": "3 Top Auto Picks for 2027 as the Industry Dynamics Evolve",
+                "published_at": "2026-12-15T14:17:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-auto-picks-2027-141700695.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-14",
+      "close": 1.2000000476837158,
+      "change_pct": 0.84033529263976,
+      "volume": 581400,
+      "relative_volume_20d": 0.8524676695698074,
+      "ma20": 1.4065000057220458,
+      "ma50": 1.6922000002861024,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-14",
+      "close": 18.40999984741211,
+      "change_pct": 1.5444054032359267,
+      "volume": 7243200,
+      "relative_volume_20d": 0.8989957788206265,
+      "ma20": 20.514000034332277,
+      "ma50": 24.964000091552734,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-14",
+      "close": 15.039999961853027,
+      "change_pct": -3.4659818003681786,
+      "volume": 13577800,
+      "relative_volume_20d": 1.1398402621889487,
+      "ma20": 17.094000148773194,
+      "ma50": 19.79759998321533,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-14",
+      "close": 11.920000076293945,
+      "change_pct": -0.5008302857679614,
+      "volume": 38230600,
+      "relative_volume_20d": 1.217687048829026,
+      "ma20": 11.738000106811523,
+      "ma50": 12.502400074005127,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-14",
+      "close": 64.01000213623047,
+      "change_pct": -2.7794567184795005,
+      "volume": 2685700,
+      "relative_volume_20d": 0.8643779227508698,
+      "ma20": 65.22450008392335,
+      "ma50": 74.4510001373291,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-14",
+      "close": 23.43000030517578,
+      "change_pct": -2.0075263291491896,
+      "volume": 12676900,
+      "relative_volume_20d": 0.7489834111007224,
+      "ma20": 26.623999977111815,
+      "ma50": 36.09019996643067,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-14",
+      "close": 32.970001220703125,
+      "change_pct": -5.773079053628061,
+      "volume": 8381500,
+      "relative_volume_20d": 0.7262070056037032,
+      "ma20": 39.027750396728514,
+      "ma50": 62.06630035400391,
+      "alerts": [
+        {
+          "id": "7154e0457e01a0c826505d72",
+          "ticker": "AAOI",
+          "category": "movement",
+          "date": "2026-12-14",
+          "title": "Variação diária -5.77%",
+          "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-16T10:12:50.707525+00:00",
+          "details": {
+            "change_pct": -5.773079053628061,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+                "published_at": "2026-12-15T21:27:00Z",
+                "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo"
+              },
+              {
+                "title": "Semtech Stocks Rise 4.33% After Piper Sandler Starts Coverage at Overweight",
+                "published_at": "2026-12-15T18:47:53Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/semtech-stocks-rise-4-33-184753267.html"
+              },
+              {
+                "title": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
+                "published_at": "2026-12-15T16:03:00Z",
+                "url": "https://www.barrons.com/articles/applied-optoelectronics-stock-oracle-earnings-ai-e096d773?siteid=yhoof2&yptr=yahoo"
+              },
+              {
+                "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler’s David O’Connor Saying the Stock ‘Discounts Too Much’ at Current Levels",
+                "published_at": "2026-12-15T15:41:44Z",
+                "url": "https://247wallst.com/investing/2026/12/15/applied-optoelectronics-sinks-8-despite-piper-sandlers-david-oconnor-saying-the-stock-discounts-too-much-at-current-levels/"
+              },
+              {
+                "title": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
+                "published_at": "2026-12-14T15:53:52Z",
+                "url": "https://www.tikr.com/blog/marvell-lumentum-merger-10-billion-synergies-mrvl-stock?ref=yahoofinance&tlnk=yf-261214-pp6m93p7"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-14",
+      "close": 7.260000228881836,
+      "change_pct": -1.4925326782267878,
+      "volume": 252300,
+      "relative_volume_20d": 0.9190085052907644,
+      "ma20": 8.299249935150147,
+      "ma50": 9.494699993133544,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-14",
+      "close": 93.58000183105469,
+      "change_pct": -2.1948144517381363,
+      "volume": 3604900,
+      "relative_volume_20d": 0.9264177733233108,
+      "ma20": 102.26550025939942,
+      "ma50": 102.14679977416992,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-14",
+      "close": 12.449999809265137,
+      "change_pct": -2.276294874906226,
+      "volume": 59048900,
+      "relative_volume_20d": 1.1147548720698202,
+      "ma20": 13.305499792098999,
+      "ma50": 14.765299949645996,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-14",
+      "close": 60.22999954223633,
+      "change_pct": -0.23190225629521333,
+      "volume": 24167200,
+      "relative_volume_20d": 1.2039331378521179,
+      "ma20": 64.75849876403808,
+      "ma50": 67.1875993347168,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-14",
+      "close": 61.54999923706055,
+      "change_pct": -1.472710045886283,
+      "volume": 2625600,
+      "relative_volume_20d": 0.6891528506691129,
+      "ma20": 67.19800052642822,
+      "ma50": 70.97975868225097,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-14",
+      "close": 145.9199981689453,
+      "change_pct": -5.098853159455641,
+      "volume": 982000,
+      "relative_volume_20d": 0.9461822701629804,
+      "ma20": 158.4414970397949,
+      "ma50": 143.70119873046875,
+      "alerts": [
+        {
+          "id": "664d278afdee6983c106a591",
+          "ticker": "CROX",
+          "category": "movement",
+          "date": "2026-12-14",
+          "title": "Variação diária -5.10%",
+          "source_url": "https://finance.yahoo.com/quote/CROX/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-16T10:12:52.181639+00:00",
+          "details": {
+            "change_pct": -5.098853159455641,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Crocs Scrubs ‘Bio-Circular’ Clog Claim After Watchdog Challenge",
+                "published_at": "2026-12-16T00:22:41Z",
+                "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-action-speaks-louder-complaint-1239500871/"
+              },
+              {
+                "title": "Crocs vet to step in as Zumiez CFO",
+                "published_at": "2026-12-15T20:21:37Z",
+                "url": "https://www.cfodive.com/news/crocs-veteran-step-zumiezs-cfo-seat/885963/"
+              },
+              {
+                "title": "CROX vs. CTAS: Which Stock Is the Better Value Option?",
+                "published_at": "2026-12-15T15:40:05Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/crox-vs-ctas-stock-better-154005223.html"
+              },
+              {
+                "title": "Birkenstock Sinks 31% in a Month as It Returns to “Relative Scarcity” in the U.S. Time to Buy?",
+                "published_at": "2026-12-14T18:59:25Z",
+                "url": "https://www.tikr.com/blog/birkenstock-sinks-31-in-a-month-as-it-returns-to-relative-scarcity-in-the-u-s-time-to-buy?ref=yahoofinance&tlnk=yf-261214-x59chhwr"
+              },
+              {
+                "title": "Crocs Faces Rising Input Costs: Can Pricing Protect Profitability?",
+                "published_at": "2026-12-14T16:05:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/crocs-faces-rising-input-costs-160500200.html"
+              }
+            ]
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-14",
+      "close": 54.38999938964844,
+      "change_pct": -1.982343224987182,
+      "volume": 7237700,
+      "relative_volume_20d": 0.736788312697044,
+      "ma20": 57.028689765930174,
+      "ma50": 57.02822631835937,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-14",
+      "close": 76.05999755859375,
+      "change_pct": 0.5286728484321879,
+      "volume": 3476000,
+      "relative_volume_20d": 0.7685113740125535,
+      "ma20": 80.40449981689453,
+      "ma50": 82.89319946289062,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}
