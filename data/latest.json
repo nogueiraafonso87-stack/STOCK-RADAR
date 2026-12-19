@@ -1,230 +1,462 @@
 {
-  "generated_at_utc": "2026-12-18T02:18:53.671974+00:00",
+  "generated_at_utc": "2026-12-19T02:08:58.986053+00:00",
   "stocks": {
     "NFLX": {
-      "asof": "2026-12-16",
-      "close": 59.599998474121094,
-      "change_pct": 1.7585774025330903,
-      "volume": 52333700,
-      "relative_volume_20d": 1.3293446499565829,
-      "ma20": 59.53599967956543,
-      "ma50": 63.28459991455078,
+      "asof": "2026-12-17",
+      "close": 60.47999954223633,
+      "change_pct": 1.4765118970553992,
+      "volume": 42728600,
+      "relative_volume_20d": 1.0621053716129678,
+      "ma20": 59.568999671936034,
+      "ma50": 63.100199966430665,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "SE": {
-      "asof": "2026-12-16",
-      "close": 71.19000244140625,
-      "change_pct": -2.785744670233159,
-      "volume": 3052300,
-      "relative_volume_20d": 0.5557720320466133,
-      "ma20": 69.51300067901612,
-      "ma50": 76.53640037536621,
+      "asof": "2026-12-17",
+      "close": 71.93000030517578,
+      "change_pct": 1.0394687995390894,
+      "volume": 3451100,
+      "relative_volume_20d": 0.6441996643762868,
+      "ma20": 69.67950077056885,
+      "ma50": 76.08180030822754,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "NKE": {
-      "asof": "2026-12-16",
-      "close": 33.59000015258789,
-      "change_pct": -0.6212990805112173,
-      "volume": 25763700,
-      "relative_volume_20d": 0.9969785363082574,
-      "ma20": 34.78636646270752,
-      "ma50": 36.159809036254885,
+      "asof": "2026-12-17",
+      "close": 34.0099983215332,
+      "change_pct": 1.2503666776939593,
+      "volume": 41180100,
+      "relative_volume_20d": 1.7307286169061682,
+      "ma20": 34.6918888092041,
+      "ma50": 36.16057716369629,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "AEVA": {
-      "asof": "2026-12-16",
-      "close": 8.859999656677246,
-      "change_pct": 1.9562725489389088,
-      "volume": 2095300,
-      "relative_volume_20d": 1.3242115907223662,
-      "ma20": 9.604999923706055,
-      "ma50": 10.363699951171874,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 9.819999694824219,
+      "change_pct": 10.835215297367174,
+      "volume": 1291400,
+      "relative_volume_20d": 0.7997423781715043,
+      "ma20": 9.597499895095826,
+      "ma50": 10.273299942016601,
+      "alerts": [
+        {
+          "id": "b9d8c7aff8138c4334726cd6",
+          "ticker": "AEVA",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +10.84%",
+          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:53.155433+00:00",
+          "details": {
+            "change_pct": 10.835215297367174,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Can THO's Proposed Carthago Deal Boost Its European RV Presence?",
+                "published_at": "2026-12-18T12:26:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/thos-proposed-carthago-deal-boost-122600375.html"
+              },
+              {
+                "title": "AutoZone's $1.5B Buyback Boost: Is It a Buy, Hold or Sell Now?",
+                "published_at": "2026-12-17T12:24:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/autozones-1-5b-buyback-boost-122400338.html"
+              },
+              {
+                "title": "Stellantis Scales Back North American Production to Curb Inventory",
+                "published_at": "2026-12-17T12:23:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-scales-back-north-american-122300265.html"
+              },
+              {
+                "title": "Cummins' New $3B Repurchase Plan: Is the Stock a Buy, Hold or Sell Now?",
+                "published_at": "2026-12-16T12:32:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-3b-repurchase-plan-stock-123200737.html"
+              },
+              {
+                "title": "Can Stellantis' Maserati Push and Brampton Deal Support Growth?",
+                "published_at": "2026-12-15T17:08:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-maserati-push-brampton-deal-170800416.html"
+              }
+            ]
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "KULR": {
-      "asof": "2026-12-16",
-      "close": 1.2100000381469727,
-      "change_pct": -2.4193525128260562,
-      "volume": 584500,
-      "relative_volume_20d": 0.8264930253603976,
-      "ma20": 1.3720000088214874,
-      "ma50": 1.6384000039100648,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 1.4299999475479126,
+      "change_pct": 18.181810121085107,
+      "volume": 1051300,
+      "relative_volume_20d": 1.4713579935900127,
+      "ma20": 1.3630000054836273,
+      "ma50": 1.6152000045776367,
+      "alerts": [
+        {
+          "id": "e92bc12f41b078953e63763e",
+          "ticker": "KULR",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +18.18%",
+          "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:53.676882+00:00",
+          "details": {
+            "change_pct": 18.181810121085107,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "OKLO": {
-      "asof": "2026-12-16",
-      "close": 18.600000381469727,
-      "change_pct": 2.0296261575660335,
-      "volume": 7539500,
-      "relative_volume_20d": 0.9121065372373437,
-      "ma20": 20.085499954223632,
-      "ma50": 24.210200080871584,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 20.219999313354492,
+      "change_pct": 8.709671498172078,
+      "volume": 9101300,
+      "relative_volume_20d": 1.0931934405751058,
+      "ma20": 20.00649995803833,
+      "ma50": 23.878200073242187,
+      "alerts": [
+        {
+          "id": "8206151bf5c7360d29d242b1",
+          "ticker": "OKLO",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +8.71%",
+          "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:54.374095+00:00",
+          "details": {
+            "change_pct": 8.709671498172078,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+                "published_at": "2026-12-18T20:52:12Z",
+                "url": "https://www.tikr.com/blog/nuscale-soars-15-as-nuclear-stocks-rally-white-house-adviser-hails-the-new-american-nuclear-renaissance?ref=yahoofinance&tlnk=yf-261218-825qr26h"
+              },
+              {
+                "title": "Oklo Expands Nuclear Fuel Alliance: Can It Fuel Long-Term Growth?",
+                "published_at": "2026-12-18T13:46:00Z",
+                "url": "https://finance.yahoo.com/energy/articles/oklo-expands-nuclear-fuel-alliance-134600835.html"
+              },
+              {
+                "title": "Could Fervo Energy Actually Climb 51% After Its $4.8 Billion DOE Loan Commitment? Or Is Morgan Stanley Totally Wrong?",
+                "published_at": "2026-12-18T11:50:22Z",
+                "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-51-after-its-4-8-billion-doe-loan-commitment-or-is-morgan-stanley-totally-wrong?ref=yahoofinance&tlnk=yf-261218-2jgr3259"
+              },
+              {
+                "title": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns",
+                "published_at": "2026-12-18T07:26:12Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/oklo-stock-clocks-best-day-in-more-than-a-month-on-expanded-collaboration-with-lightbridge-retail-flags-bull-trap-concerns/cNddhklRaPm"
+              },
+              {
+                "title": "Oklo (OKLO) Stock Fair Value Falls As Analysts Rework Growth And Execution Risk",
+                "published_at": "2026-12-18T04:22:11Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-oklo-stock-fair-value-042211573.html"
+              }
+            ]
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "FIG": {
-      "asof": "2026-12-16",
-      "close": 14.899999618530273,
-      "change_pct": 2.054789241247579,
-      "volume": 8726200,
-      "relative_volume_20d": 0.6916095325164349,
-      "ma20": 16.6895001411438,
-      "ma50": 19.50879997253418,
+      "asof": "2026-12-17",
+      "close": 15.0,
+      "change_pct": 0.6711435169794333,
+      "volume": 9832000,
+      "relative_volume_20d": 0.7900685363562509,
+      "ma20": 16.573000144958495,
+      "ma50": 19.376399955749513,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "RIVN": {
-      "asof": "2026-12-16",
-      "close": 11.649999618530273,
-      "change_pct": 0.3445302587069543,
-      "volume": 28171600,
-      "relative_volume_20d": 0.8843702170947498,
-      "ma20": 11.702000045776368,
-      "ma50": 12.385400047302246,
+      "asof": "2026-12-17",
+      "close": 11.819999694824219,
+      "change_pct": 1.4592281704760346,
+      "volume": 26505700,
+      "relative_volume_20d": 0.826394412156173,
+      "ma20": 11.703000020980834,
+      "ma50": 12.335000038146973,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "BIDU": {
-      "asof": "2026-12-16",
-      "close": 61.439998626708984,
-      "change_pct": -1.3962489606924589,
-      "volume": 2582400,
-      "relative_volume_20d": 0.8659495131045953,
-      "ma20": 64.15749988555908,
-      "ma50": 73.44520011901855,
+      "asof": "2026-12-17",
+      "close": 61.900001525878906,
+      "change_pct": 0.7487026521025175,
+      "volume": 2644700,
+      "relative_volume_20d": 0.8990517242844589,
+      "ma20": 63.7920000076294,
+      "ma50": 72.97720008850098,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "ASTS": {
-      "asof": "2026-12-16",
-      "close": 23.020000457763672,
-      "change_pct": 0.1740683913149077,
-      "volume": 14562000,
-      "relative_volume_20d": 0.8956760656681496,
-      "ma20": 26.11549997329712,
-      "ma50": 34.57900001525879,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 25.959999084472656,
+      "change_pct": 12.77149682122376,
+      "volume": 16548100,
+      "relative_volume_20d": 1.0337991169529723,
+      "ma20": 26.138999938964844,
+      "ma50": 33.88519996643066,
+      "alerts": [
+        {
+          "id": "79e213d537ae85acab315617",
+          "ticker": "ASTS",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +12.77%",
+          "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:55.714465+00:00",
+          "details": {
+            "change_pct": 12.77149682122376,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
+                "published_at": "2026-12-19T01:12:28Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/gogo-gogo-stock-gets-fair-011228599.html"
+              },
+              {
+                "title": "SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog Starship’s Flight Rate",
+                "published_at": "2026-12-18T17:26:19Z",
+                "url": "https://www.tikr.com/blog/spacex-plans-ten-starship-launch-pads-in-louisiana-says-spacexs-president-ten-pads-could-unclog-starships-flight-rate?ref=yahoofinance&tlnk=yf-261218-fcr24vv7"
+              },
+              {
+                "title": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
+                "published_at": "2026-12-18T15:38:00Z",
+                "url": "https://247wallst.com/investing/2026/12/18/hold-ast-spacemobile-near-26-why-670-trailing-growth-still-faces-a-628m-reality-check/"
+              },
+              {
+                "title": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
+                "published_at": "2026-12-18T14:47:35Z",
+                "url": "https://247wallst.com/investing/2026/12/18/cathie-woods-flagship-fund-holds-more-spacex-than-anything-but-tesla-the-stock-is-up-9-this-week-ahead-of-starships-double-catch-attempt/"
+              },
+              {
+                "title": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+                "published_at": "2026-12-18T06:10:54Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi"
+              }
+            ]
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "AAOI": {
-      "asof": "2026-12-16",
-      "close": 33.25,
-      "change_pct": 4.8234575024135085,
-      "volume": 10002700,
-      "relative_volume_20d": 0.8659761505283626,
-      "ma20": 37.75725030899048,
-      "ma50": 58.33110027313232,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 37.2400016784668,
+      "change_pct": 12.000005048020434,
+      "volume": 13794800,
+      "relative_volume_20d": 1.2358456886098528,
+      "ma20": 37.57975034713745,
+      "ma50": 56.62510028839111,
+      "alerts": [
+        {
+          "id": "591fba9525dfc7627a57ba1f",
+          "ticker": "AAOI",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +12.00%",
+          "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:56.184274+00:00",
+          "details": {
+            "change_pct": 12.000005048020434,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45?",
+                "published_at": "2026-12-18T18:58:20Z",
+                "url": "https://247wallst.com/investing/2026/12/18/applied-optoelectronics-is-down-22-in-a-month-and-is-sliding-5-today-what-will-it-take-to-get-aaoi-stock-back-to-45/"
+              },
+              {
+                "title": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally",
+                "published_at": "2026-12-18T16:58:36Z",
+                "url": "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally?ref=yahoofinance&tlnk=yf-261218-cf85pvjv"
+              },
+              {
+                "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+                "published_at": "2026-12-18T12:30:17Z",
+                "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18"
+              },
+              {
+                "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
+                "published_at": "2026-12-17T21:18:27Z",
+                "url": "https://www.tikr.com/blog/coherent-soars-11-lumentum-up-11-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-gpwchqp9"
+              },
+              {
+                "title": "Applied Optoelectronics Sinks 10% in a Week: “How You Finance Growth Matters Just as Much as Underlying Demand”",
+                "published_at": "2026-12-17T16:36:58Z",
+                "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-10-in-a-week-how-you-finance-growth-matters-just-as-much-as-underlying-demand?ref=yahoofinance&tlnk=yf-261217-v7mvg59x"
+              }
+            ]
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "ADUR": {
-      "asof": "2026-12-16",
-      "close": 7.079999923706055,
-      "change_pct": 1.1428560529436416,
-      "volume": 191500,
-      "relative_volume_20d": 0.6908120197684067,
-      "ma20": 8.071249961853027,
-      "ma50": 9.297899990081786,
+      "asof": "2026-12-17",
+      "close": 7.400000095367432,
+      "change_pct": 4.51977648460018,
+      "volume": 272200,
+      "relative_volume_20d": 0.9899081734703155,
+      "ma20": 8.03224995136261,
+      "ma50": 9.222999982833862,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "LULU": {
-      "asof": "2026-12-16",
-      "close": 90.5,
-      "change_pct": 0.04421945161638963,
-      "volume": 3352300,
-      "relative_volume_20d": 0.836810370327842,
-      "ma20": 100.833500289917,
-      "ma50": 102.03099975585937,
+      "asof": "2026-12-17",
+      "close": 92.37000274658203,
+      "change_pct": 2.0663013774387062,
+      "volume": 2651000,
+      "relative_volume_20d": 0.6553948315034525,
+      "ma20": 99.91300048828126,
+      "ma50": 102.04079986572266,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "SOFI": {
-      "asof": "2026-12-16",
-      "close": 11.979999542236328,
-      "change_pct": -0.49834235719935505,
-      "volume": 52482500,
-      "relative_volume_20d": 0.9499532602904514,
-      "ma20": 13.049999761581422,
-      "ma50": 14.612099933624268,
-      "alerts": [],
+      "asof": "2026-12-17",
+      "close": 12.609999656677246,
+      "change_pct": 5.258765763886797,
+      "volume": 48264300,
+      "relative_volume_20d": 0.8731638124478801,
+      "ma20": 12.97499976158142,
+      "ma50": 14.55109992980957,
+      "alerts": [
+        {
+          "id": "cf587cd88d3f2ab7bf05220f",
+          "ticker": "SOFI",
+          "category": "movement",
+          "date": "2026-12-17",
+          "title": "Variação diária +5.26%",
+          "source_url": "https://finance.yahoo.com/quote/SOFI/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-19T02:08:57.151998+00:00",
+          "details": {
+            "change_pct": 5.258765763886797,
+            "context": "Notícias próximas da sessão; relação causal não confirmada.",
+            "related_news": [
+              {
+                "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
+                "published_at": "2026-12-18T23:51:36Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-fiserv-expands-amex-pact-and-quantum-defense-as-inflation-pressures-lenders/cNd32MxRa5M"
+              },
+              {
+                "title": "What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?",
+                "published_at": "2026-12-18T20:09:10Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/does-paypal-holdings-pypl-hiring-200910357.html"
+              },
+              {
+                "title": "Did Mortgage Score Bundle Just Shift Fair Isaac (FICO) Stock Narrative?",
+                "published_at": "2026-12-18T18:08:29Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/did-mortgage-score-bundle-just-180829823.html"
+              },
+              {
+                "title": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+                "published_at": "2026-12-18T14:06:00Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-advances-texas-data-centers-140600264.html"
+              },
+              {
+                "title": "SoFi Could Be Building a Much More Profitable Business Than Its Stock Price Suggests",
+                "published_at": "2026-12-18T13:47:24Z",
+                "url": "https://247wallst.com/investing/2026/12/18/sofi-could-be-building-a-much-more-profitable-business-than-its-stock-price-suggests/"
+              }
+            ]
+          }
+        }
+      ],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "UBER": {
-      "asof": "2026-12-16",
-      "close": 58.29999923706055,
-      "change_pct": 1.1977063346619854,
-      "volume": 40518900,
-      "relative_volume_20d": 1.8952371285723173,
-      "ma20": 63.61399898529053,
-      "ma50": 66.73459922790528,
+      "asof": "2026-12-17",
+      "close": 58.93000030517578,
+      "change_pct": 1.0806193419548915,
+      "volume": 29400700,
+      "relative_volume_20d": 1.3187695007275486,
+      "ma20": 63.12249889373779,
+      "ma50": 66.54419929504394,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "SYF": {
-      "asof": "2026-12-16",
-      "close": 60.060001373291016,
-      "change_pct": 1.1962980917000543,
-      "volume": 4631900,
-      "relative_volume_20d": 1.3013367646810925,
-      "ma20": 66.05550041198731,
-      "ma50": 70.50021301269531,
+      "asof": "2026-12-17",
+      "close": 61.81999969482422,
+      "change_pct": 2.9304000687483844,
+      "volume": 3577300,
+      "relative_volume_20d": 1.0036881112072848,
+      "ma20": 65.63850021362305,
+      "ma50": 70.30453201293945,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "CROX": {
-      "asof": "2026-12-16",
-      "close": 143.47000122070312,
-      "change_pct": 0.9427962371460374,
-      "volume": 1008600,
-      "relative_volume_20d": 0.9988907816028206,
-      "ma20": 156.78149795532227,
-      "ma50": 144.64499877929688,
+      "asof": "2026-12-17",
+      "close": 144.55999755859375,
+      "change_pct": 0.7597381533536396,
+      "volume": 863800,
+      "relative_volume_20d": 0.8657783034233223,
+      "ma20": 155.87149810791016,
+      "ma50": 145.23219879150392,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "PYPL": {
-      "asof": "2026-12-16",
-      "close": 53.66999816894531,
-      "change_pct": 1.1687067687111918,
-      "volume": 13021000,
-      "relative_volume_20d": 1.3478619344680935,
-      "ma20": 56.53179569244385,
-      "ma50": 56.987486572265624,
+      "asof": "2026-12-17",
+      "close": 54.2400016784668,
+      "change_pct": 1.0620524109711926,
+      "volume": 7713200,
+      "relative_volume_20d": 0.7897099762161454,
+      "ma20": 56.35627899169922,
+      "ma50": 56.97593795776367,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "DECK": {
-      "asof": "2026-12-16",
-      "close": 73.80999755859375,
-      "change_pct": 1.1095856967037632,
-      "volume": 4252700,
-      "relative_volume_20d": 0.9260723097258606,
-      "ma20": 79.49799957275391,
-      "ma50": 82.59199935913085,
+      "asof": "2026-12-17",
+      "close": 74.41999816894531,
+      "change_pct": 0.8264471352506408,
+      "volume": 4022600,
+      "relative_volume_20d": 0.8815643131475283,
+      "ma20": 79.03899955749512,
+      "ma50": 82.4727993774414,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"

@@ -1,6 +1,232 @@
 {
-  "generated_at_utc": "2026-12-18T02:18:53.674697+00:00",
+  "generated_at_utc": "2026-12-19T02:08:58.988872+00:00",
   "events": [
+    {
+      "id": "e92bc12f41b078953e63763e",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +18.18%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:53.676882+00:00",
+      "details": {
+        "change_pct": 18.181810121085107,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "cf587cd88d3f2ab7bf05220f",
+      "ticker": "SOFI",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +5.26%",
+      "source_url": "https://finance.yahoo.com/quote/SOFI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:57.151998+00:00",
+      "details": {
+        "change_pct": 5.258765763886797,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
+            "published_at": "2026-12-18T23:51:36Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-fiserv-expands-amex-pact-and-quantum-defense-as-inflation-pressures-lenders/cNd32MxRa5M"
+          },
+          {
+            "title": "What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?",
+            "published_at": "2026-12-18T20:09:10Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/does-paypal-holdings-pypl-hiring-200910357.html"
+          },
+          {
+            "title": "Did Mortgage Score Bundle Just Shift Fair Isaac (FICO) Stock Narrative?",
+            "published_at": "2026-12-18T18:08:29Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/did-mortgage-score-bundle-just-180829823.html"
+          },
+          {
+            "title": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+            "published_at": "2026-12-18T14:06:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-advances-texas-data-centers-140600264.html"
+          },
+          {
+            "title": "SoFi Could Be Building a Much More Profitable Business Than Its Stock Price Suggests",
+            "published_at": "2026-12-18T13:47:24Z",
+            "url": "https://247wallst.com/investing/2026/12/18/sofi-could-be-building-a-much-more-profitable-business-than-its-stock-price-suggests/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b9d8c7aff8138c4334726cd6",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +10.84%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:53.155433+00:00",
+      "details": {
+        "change_pct": 10.835215297367174,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Can THO's Proposed Carthago Deal Boost Its European RV Presence?",
+            "published_at": "2026-12-18T12:26:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/thos-proposed-carthago-deal-boost-122600375.html"
+          },
+          {
+            "title": "AutoZone's $1.5B Buyback Boost: Is It a Buy, Hold or Sell Now?",
+            "published_at": "2026-12-17T12:24:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/autozones-1-5b-buyback-boost-122400338.html"
+          },
+          {
+            "title": "Stellantis Scales Back North American Production to Curb Inventory",
+            "published_at": "2026-12-17T12:23:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-scales-back-north-american-122300265.html"
+          },
+          {
+            "title": "Cummins' New $3B Repurchase Plan: Is the Stock a Buy, Hold or Sell Now?",
+            "published_at": "2026-12-16T12:32:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-3b-repurchase-plan-stock-123200737.html"
+          },
+          {
+            "title": "Can Stellantis' Maserati Push and Brampton Deal Support Growth?",
+            "published_at": "2026-12-15T17:08:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-maserati-push-brampton-deal-170800416.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8206151bf5c7360d29d242b1",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +8.71%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:54.374095+00:00",
+      "details": {
+        "change_pct": 8.709671498172078,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+            "published_at": "2026-12-18T20:52:12Z",
+            "url": "https://www.tikr.com/blog/nuscale-soars-15-as-nuclear-stocks-rally-white-house-adviser-hails-the-new-american-nuclear-renaissance?ref=yahoofinance&tlnk=yf-261218-825qr26h"
+          },
+          {
+            "title": "Oklo Expands Nuclear Fuel Alliance: Can It Fuel Long-Term Growth?",
+            "published_at": "2026-12-18T13:46:00Z",
+            "url": "https://finance.yahoo.com/energy/articles/oklo-expands-nuclear-fuel-alliance-134600835.html"
+          },
+          {
+            "title": "Could Fervo Energy Actually Climb 51% After Its $4.8 Billion DOE Loan Commitment? Or Is Morgan Stanley Totally Wrong?",
+            "published_at": "2026-12-18T11:50:22Z",
+            "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-51-after-its-4-8-billion-doe-loan-commitment-or-is-morgan-stanley-totally-wrong?ref=yahoofinance&tlnk=yf-261218-2jgr3259"
+          },
+          {
+            "title": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns",
+            "published_at": "2026-12-18T07:26:12Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/oklo-stock-clocks-best-day-in-more-than-a-month-on-expanded-collaboration-with-lightbridge-retail-flags-bull-trap-concerns/cNddhklRaPm"
+          },
+          {
+            "title": "Oklo (OKLO) Stock Fair Value Falls As Analysts Rework Growth And Execution Risk",
+            "published_at": "2026-12-18T04:22:11Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-oklo-stock-fair-value-042211573.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "79e213d537ae85acab315617",
+      "ticker": "ASTS",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +12.77%",
+      "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:55.714465+00:00",
+      "details": {
+        "change_pct": 12.77149682122376,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
+            "published_at": "2026-12-19T01:12:28Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gogo-gogo-stock-gets-fair-011228599.html"
+          },
+          {
+            "title": "SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog Starship’s Flight Rate",
+            "published_at": "2026-12-18T17:26:19Z",
+            "url": "https://www.tikr.com/blog/spacex-plans-ten-starship-launch-pads-in-louisiana-says-spacexs-president-ten-pads-could-unclog-starships-flight-rate?ref=yahoofinance&tlnk=yf-261218-fcr24vv7"
+          },
+          {
+            "title": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
+            "published_at": "2026-12-18T15:38:00Z",
+            "url": "https://247wallst.com/investing/2026/12/18/hold-ast-spacemobile-near-26-why-670-trailing-growth-still-faces-a-628m-reality-check/"
+          },
+          {
+            "title": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
+            "published_at": "2026-12-18T14:47:35Z",
+            "url": "https://247wallst.com/investing/2026/12/18/cathie-woods-flagship-fund-holds-more-spacex-than-anything-but-tesla-the-stock-is-up-9-this-week-ahead-of-starships-double-catch-attempt/"
+          },
+          {
+            "title": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+            "published_at": "2026-12-18T06:10:54Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "591fba9525dfc7627a57ba1f",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-17",
+      "title": "Variação diária +12.00%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-19T02:08:56.184274+00:00",
+      "details": {
+        "change_pct": 12.000005048020434,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Applied Optoelectronics Is Down 22% in a Month and Is Sliding 5% Today. What Will It Take to Get AAOI Stock Back to $45?",
+            "published_at": "2026-12-18T18:58:20Z",
+            "url": "https://247wallst.com/investing/2026/12/18/applied-optoelectronics-is-down-22-in-a-month-and-is-sliding-5-today-what-will-it-take-to-get-aaoi-stock-back-to-45/"
+          },
+          {
+            "title": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally",
+            "published_at": "2026-12-18T16:58:36Z",
+            "url": "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally?ref=yahoofinance&tlnk=yf-261218-cf85pvjv"
+          },
+          {
+            "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+            "published_at": "2026-12-18T12:30:17Z",
+            "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18"
+          },
+          {
+            "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
+            "published_at": "2026-12-17T21:18:27Z",
+            "url": "https://www.tikr.com/blog/coherent-soars-11-lumentum-up-11-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-gpwchqp9"
+          },
+          {
+            "title": "Applied Optoelectronics Sinks 10% in a Week: “How You Finance Growth Matters Just as Much as Underlying Demand”",
+            "published_at": "2026-12-17T16:36:58Z",
+            "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-10-in-a-week-how-you-finance-growth-matters-just-as-much-as-underlying-demand?ref=yahoofinance&tlnk=yf-261217-v7mvg59x"
+          }
+        ]
+      }
+    },
     {
       "id": "7154e0457e01a0c826505d72",
       "ticker": "AAOI",
