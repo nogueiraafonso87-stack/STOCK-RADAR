@@ -1,6 +1,317 @@
 {
-  "generated_at_utc": "2026-12-19T02:08:58.988872+00:00",
+  "generated_at_utc": "2026-12-20T01:55:39.103281+00:00",
   "events": [
+    {
+      "id": "f868925c6deae4e638001917",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária +7.43%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:32.219878+00:00",
+      "details": {
+        "change_pct": 7.433813834998415,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Can THO's Proposed Carthago Deal Boost Its European RV Presence?",
+            "published_at": "2026-12-18T12:26:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/thos-proposed-carthago-deal-boost-122600375.html"
+          },
+          {
+            "title": "AutoZone's $1.5B Buyback Boost: Is It a Buy, Hold or Sell Now?",
+            "published_at": "2026-12-17T12:24:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/autozones-1-5b-buyback-boost-122400338.html"
+          },
+          {
+            "title": "Stellantis Scales Back North American Production to Curb Inventory",
+            "published_at": "2026-12-17T12:23:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-scales-back-north-american-122300265.html"
+          },
+          {
+            "title": "Cummins' New $3B Repurchase Plan: Is the Stock a Buy, Hold or Sell Now?",
+            "published_at": "2026-12-16T12:32:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-3b-repurchase-plan-stock-123200737.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ee2f1294c263ca5e5f3f9f86",
+      "ticker": "OKLO",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 2.04× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:33.191191+00:00",
+      "details": {
+        "relative_volume": 2.0429649709175117,
+        "average_volume": 8455260.0
+      }
+    },
+    {
+      "id": "bc7e9f1cb0e16d47f02bfcb5",
+      "ticker": "ASTS",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária +8.32%",
+      "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:35.099297+00:00",
+      "details": {
+        "change_pct": 8.320500119172557,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?",
+            "published_at": "2026-12-19T19:07:10Z",
+            "url": "https://www.tikr.com/blog/intuitive-machines-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261219-252383g4"
+          },
+          {
+            "title": "Should Data Breach Settlement Require Action From AT&T (T) Investors?",
+            "published_at": "2026-12-19T10:08:30Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/data-breach-settlement-require-action-100830641.html"
+          },
+          {
+            "title": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
+            "published_at": "2026-12-19T01:12:28Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gogo-gogo-stock-gets-fair-011228599.html"
+          },
+          {
+            "title": "SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog Starship’s Flight Rate",
+            "published_at": "2026-12-18T17:26:19Z",
+            "url": "https://www.tikr.com/blog/spacex-plans-ten-starship-launch-pads-in-louisiana-says-spacexs-president-ten-pads-could-unclog-starships-flight-rate?ref=yahoofinance&tlnk=yf-261218-fcr24vv7"
+          },
+          {
+            "title": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
+            "published_at": "2026-12-18T15:38:00Z",
+            "url": "https://247wallst.com/investing/2026/12/18/hold-ast-spacemobile-near-26-why-670-trailing-growth-still-faces-a-628m-reality-check/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b68c8cbd3c74fff809f4c8ed",
+      "ticker": "NKE",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária -6.65%",
+      "source_url": "https://finance.yahoo.com/quote/NKE/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:31.868264+00:00",
+      "details": {
+        "change_pct": -6.645099773798869,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "32 Years Ago, Warren Buffett Explained Why He Wouldn't Buy Nike Stock. That Logic Still Holds Today.",
+            "published_at": "2026-12-19T19:22:01Z",
+            "url": "https://www.fool.com/investing/2026/12/19/32-years-ago-warren-buffett-explained-why-he-wouldn-t-buy-nike-stock-that-logic-still-holds-today/"
+          },
+          {
+            "title": "lululemon Is Down 60% From Its High. Its New CEO Wants to “Reclaim Our Authority in Sweat.” Time to Buy?",
+            "published_at": "2026-12-19T17:52:33Z",
+            "url": "https://www.tikr.com/blog/lululemon-is-down-59-from-its-high-its-new-ceo-wants-to-reclaim-our-authority-in-sweat-time-to-buy?ref=yahoofinance&tlnk=yf-261219-9m4pqvf6"
+          },
+          {
+            "title": "Nike's $1.64 Annual Dividend Exceeds Its Full-Year Earnings Forecast. Can Investors Count on the 4.9% Yield in 2027?",
+            "published_at": "2026-12-19T12:08:02Z",
+            "url": "https://www.fool.com/investing/2026/12/19/nike-s-usd1-64-annual-dividend-exceeds-its-full-year-earnings-forecast-can-investors-count-on-the-4-9-yield-in-2027/"
+          },
+          {
+            "title": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
+            "published_at": "2026-12-19T10:00:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/two-years-turnaround-nike-ceo-100000189.html"
+          },
+          {
+            "title": "Nike Is Earning Less Than It Pays in Dividends. Here's What I Think Happens to the Payout.",
+            "published_at": "2026-12-19T07:31:02Z",
+            "url": "https://www.fool.com/investing/2026/12/19/nike-is-earning-less-than-it-pays-in-dividends-here-s-what-i-think-happens-to-the-payout/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b0f323dce17d8d62e7c85d2c",
+      "ticker": "NFLX",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 2.17× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/NFLX/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:31.148840+00:00",
+      "details": {
+        "relative_volume": 2.170592262055677,
+        "average_volume": 41019680.0
+      }
+    },
+    {
+      "id": "8babbd6bc9d98db1cc4b9f36",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária -5.59%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:32.663565+00:00",
+      "details": {
+        "change_pct": -5.5944004643660445,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
+    {
+      "id": "638030bd52fefa0c496a885b",
+      "ticker": "PYPL",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 2.20× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/PYPL/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:38.556029+00:00",
+      "details": {
+        "relative_volume": 2.1976814162464757,
+        "average_volume": 9762425.0
+      }
+    },
+    {
+      "id": "5d5fb994b4dd89469832e88b",
+      "ticker": "RIVN",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária +6.35%",
+      "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:34.107523+00:00",
+      "details": {
+        "change_pct": 6.345177828798199,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
+            "published_at": "2026-12-19T19:21:15Z",
+            "url": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&tlnk=yf-261219-xw7m54ww"
+          },
+          {
+            "title": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
+            "published_at": "2026-12-19T15:03:18Z",
+            "url": "https://247wallst.com/investing/2026/12/19/lucids-technology-could-be-more-valuable-than-its-current-vehicle-sales-suggest/"
+          },
+          {
+            "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
+            "published_at": "2026-12-19T13:50:01Z",
+            "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/"
+          },
+          {
+            "title": "Tesla Stock And The China Minerals Question Investors Cannot Ignore",
+            "published_at": "2026-12-19T12:10:45Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-china-minerals-investors-121045676.html"
+          },
+          {
+            "title": "Rivian Is Down 40% This Year. Here's What $5,000 Could Be Worth by 2030 if the R2 Keeps Selling.",
+            "published_at": "2026-12-19T02:20:01Z",
+            "url": "https://www.fool.com/investing/2026/12/18/rivian-is-down-40-this-year-here-s-what-usd5-000-could-be-worth-by-2030-if-the-r2-keeps-selling/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "436f9db38c2fb44e6b387b8f",
+      "ticker": "NKE",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 2.99× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/NKE/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:31.868279+00:00",
+      "details": {
+        "relative_volume": 2.993926474955354,
+        "average_volume": 24582100.0
+      }
+    },
+    {
+      "id": "3bbb0f3c35a1ac4db53b8546",
+      "ticker": "KULR",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 4.90× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "alta",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:32.663580+00:00",
+      "details": {
+        "relative_volume": 4.9042722791826945,
+        "average_volume": 683710.0
+      }
+    },
+    {
+      "id": "25fd7ce9fb51ccc25d996451",
+      "ticker": "SYF",
+      "category": "volume",
+      "date": "2026-12-18",
+      "title": "Volume 2.50× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/SYF/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:37.921066+00:00",
+      "details": {
+        "relative_volume": 2.504372227217485,
+        "average_volume": 3542245.0
+      }
+    },
+    {
+      "id": "052d284aac21fcfeb3b9ca0c",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-18",
+      "title": "Variação diária +8.26%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-20T01:55:33.191174+00:00",
+      "details": {
+        "change_pct": 8.25915001486166,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Nuclear Stock newcleo Soars 61% in a Day",
+            "published_at": "2026-12-19T13:18:41Z",
+            "url": "https://247wallst.com/investing/2026/12/19/nuclear-stock-newcleo-soars-61-in-a-day/"
+          },
+          {
+            "title": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+            "published_at": "2026-12-19T11:26:36Z",
+            "url": "https://www.tikr.com/blog/oklo-stock-nuclear-rally-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-9754h6j3"
+          },
+          {
+            "title": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
+            "published_at": "2026-12-19T03:20:02Z",
+            "url": "https://www.fool.com/investing/2026/12/18/bwx-technologies-vs-oklo-which-nuclear-stock-is-the-better-buy-after-nuscales-setback/"
+          },
+          {
+            "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+            "published_at": "2026-12-18T20:52:12Z",
+            "url": "https://www.tikr.com/blog/nuscale-soars-15-as-nuclear-stocks-rally-white-house-adviser-hails-the-new-american-nuclear-renaissance?ref=yahoofinance&tlnk=yf-261218-825qr26h"
+          },
+          {
+            "title": "Oklo Expands Nuclear Fuel Alliance: Can It Fuel Long-Term Growth?",
+            "published_at": "2026-12-18T13:46:00Z",
+            "url": "https://finance.yahoo.com/energy/articles/oklo-expands-nuclear-fuel-alliance-134600835.html"
+          }
+        ]
+      }
+    },
     {
       "id": "e92bc12f41b078953e63763e",
       "ticker": "KULR",
