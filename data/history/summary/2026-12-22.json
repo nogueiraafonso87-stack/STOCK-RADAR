@@ -1,0 +1,10 @@
+{
+  "generated_at_utc": "2026-12-22T03:56:34.524184+00:00",
+  "event_ids": [
+    "ae47e1ac5d105fc3acfac8ef",
+    "757dea2e5ff3e30e3bdb6811",
+    "70a0dc1e0942b52bc34546ee",
+    "2ee82521e6e34763f164b882"
+  ],
+  "summary": "# Resumo diário — STOCK-RADAR\n\nData: 2026-12-22 (UTC)\n\n- **RIVN · Movimentos relevantes** (2026-12-21): Variação diária +10.26%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/RIVN/history/)\n- **ASTS · Volume anormal** (2026-12-21): Volume 3.47× a média das 20 sessões anteriores. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/ASTS/history/)\n- **ASTS · Movimentos relevantes** (2026-12-21): Variação diária +16.75%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/ASTS/history/)\n- **KULR · Movimentos relevantes** (2026-12-21): Variação diária -5.19%. Estado: confirmado. [Fonte](https://finance.yahoo.com/quote/KULR/history/)\n\n## Estado das fontes\n\n- market: consulta com dados; execução 2026-12-22T03:56:34.267491+00:00; falhas: 0.\n- sec: indisponível; execução 2026-12-22T03:56:34.443071+00:00; falhas: 1.\n\nGuidance e consenso: N/D quando não há extração ou fonte validada. Documentos SEC classificados automaticamente exigem revisão. Notícias associadas não demonstram a causa de um movimento.\n"
+}

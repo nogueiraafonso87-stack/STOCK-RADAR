@@ -1,163 +1,15 @@
 {
-  "generated_at_utc": "2026-12-21T02:02:41.348730+00:00",
+  "generated_at_utc": "2026-12-22T03:56:34.267724+00:00",
   "stocks": {
     "NFLX": {
-      "asof": "2026-12-18",
-      "close": 61.529998779296875,
-      "change_pct": 1.7361098627775018,
-      "volume": 89037000,
-      "relative_volume_20d": 2.170592262055677,
-      "ma20": 59.72249965667724,
-      "ma50": 62.89939994812012,
-      "alerts": [
-        {
-          "id": "b0f323dce17d8d62e7c85d2c",
-          "ticker": "NFLX",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 2.17× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/NFLX/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:35.926182+00:00",
-          "details": {
-            "relative_volume": 2.170592262055677,
-            "average_volume": 41019680.0
-          }
-        }
-      ],
-      "technical_alerts": [],
-      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
-    },
-    "SE": {
-      "asof": "2026-12-18",
-      "close": 74.94000244140625,
-      "change_pct": 4.184626892061738,
-      "volume": 4688300,
-      "relative_volume_20d": 0.8798932484525905,
-      "ma20": 70.12950077056885,
-      "ma50": 75.7228003692627,
+      "asof": "2026-12-21",
+      "close": 63.06999969482422,
+      "change_pct": 2.5028456786602593,
+      "volume": 45936500,
+      "relative_volume_20d": 1.0539259323160055,
+      "ma20": 60.03949966430664,
+      "ma50": 62.754799880981444,
       "alerts": [],
-      "technical_alerts": [],
-      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
-    },
-    "NKE": {
-      "asof": "2026-12-18",
-      "close": 31.75,
-      "change_pct": -6.645099773798869,
-      "volume": 73597000,
-      "relative_volume_20d": 2.993926474955354,
-      "ma20": 34.58229217529297,
-      "ma50": 36.10863121032715,
-      "alerts": [
-        {
-          "id": "b68c8cbd3c74fff809f4c8ed",
-          "ticker": "NKE",
-          "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária -6.65%",
-          "source_url": "https://finance.yahoo.com/quote/NKE/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:36.477815+00:00",
-          "details": {
-            "change_pct": -6.645099773798869,
-            "context": "Notícias próximas da sessão; relação causal não confirmada.",
-            "related_news": [
-              {
-                "title": "Nike CEO Elliott Hill Sees ‘Achievable Plan’ But Faces Pressure After Earnings Miss — Stephanie Link Asks When They'll ‘Pull the Plug’",
-                "published_at": "2026-12-20T21:30:06Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/nike-ceo-elliott-hill-sees-213006463.html"
-              },
-              {
-                "title": "Nike Stock Is at Its Lowest Price Since 2013. Is It Finally a Buy?",
-                "published_at": "2026-12-20T18:45:01Z",
-                "url": "https://www.fool.com/investing/2026/12/20/nike-stock-is-at-its-lowest-price-since-2013-is-it-finally-a-buy/"
-              },
-              {
-                "title": "Nike or CVS: Only One Gets My Dividend Dollars for the Next 20 Years",
-                "published_at": "2026-12-20T17:20:34Z",
-                "url": "https://www.tikr.com/blog/nike-or-cvs-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261220-xq52xp8h"
-              },
-              {
-                "title": "Nike’s CFO Tells Staff It Will “Drain $4 Billion” Over 12 Months. Its Dividend Already Tops Its Earnings Guide",
-                "published_at": "2026-12-20T17:19:17Z",
-                "url": "https://www.tikr.com/blog/nikes-cfo-tells-staff-it-will-drain-4-billion-over-12-months-its-dividend-already-tops-its-earnings-guide?ref=yahoofinancedividend&tlnk=yf-261220-cfq382j8"
-              },
-              {
-                "title": "Why Nike Stock Is Down 6.6% And What's Next After Weak Earnings",
-                "published_at": "2026-12-20T15:08:04Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/why-nike-stock-down-6-150804066.html"
-              }
-            ]
-          }
-        },
-        {
-          "id": "436f9db38c2fb44e6b387b8f",
-          "ticker": "NKE",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 2.99× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/NKE/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:36.477827+00:00",
-          "details": {
-            "relative_volume": 2.993926474955354,
-            "average_volume": 24582100.0
-          }
-        }
-      ],
-      "technical_alerts": [],
-      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
-    },
-    "AEVA": {
-      "asof": "2026-12-18",
-      "close": 10.550000190734863,
-      "change_pct": 7.433813834998415,
-      "volume": 2225000,
-      "relative_volume_20d": 1.3956362062530774,
-      "ma20": 9.646499919891358,
-      "ma50": 10.210499954223632,
-      "alerts": [
-        {
-          "id": "f868925c6deae4e638001917",
-          "ticker": "AEVA",
-          "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária +7.43%",
-          "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:36.881202+00:00",
-          "details": {
-            "change_pct": 7.433813834998415,
-            "context": "Notícias próximas da sessão; relação causal não confirmada.",
-            "related_news": [
-              {
-                "title": "Can THO's Proposed Carthago Deal Boost Its European RV Presence?",
-                "published_at": "2026-12-18T12:26:00Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/thos-proposed-carthago-deal-boost-122600375.html"
-              },
-              {
-                "title": "AutoZone's $1.5B Buyback Boost: Is It a Buy, Hold or Sell Now?",
-                "published_at": "2026-12-17T12:24:00Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/autozones-1-5b-buyback-boost-122400338.html"
-              },
-              {
-                "title": "Stellantis Scales Back North American Production to Curb Inventory",
-                "published_at": "2026-12-17T12:23:00Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-scales-back-north-american-122300265.html"
-              },
-              {
-                "title": "Cummins' New $3B Repurchase Plan: Is the Stock a Buy, Hold or Sell Now?",
-                "published_at": "2026-12-16T12:32:00Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-3b-repurchase-plan-stock-123200737.html"
-              }
-            ]
-          }
-        }
-      ],
       "technical_alerts": [
         {
           "type": "ma50_cross",
@@ -166,44 +18,70 @@
       ],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
+    "SE": {
+      "asof": "2026-12-21",
+      "close": 75.73999786376953,
+      "change_pct": 1.067514540033243,
+      "volume": 3385700,
+      "relative_volume_20d": 0.6437138698788034,
+      "ma20": 70.78500061035156,
+      "ma50": 75.33260032653808,
+      "alerts": [],
+      "technical_alerts": [
+        {
+          "type": "ma50_cross",
+          "message": "Cruzou a média móvel de 50 sessões para cima"
+        }
+      ],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-21",
+      "close": 32.38999938964844,
+      "change_pct": 2.0157461091289353,
+      "volume": 37406800,
+      "relative_volume_20d": 1.3956675385515716,
+      "ma20": 34.574398803710935,
+      "ma50": 36.07007850646973,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-21",
+      "close": 10.670000076293945,
+      "change_pct": 1.1374396529818753,
+      "volume": 1605900,
+      "relative_volume_20d": 0.9885777076003952,
+      "ma20": 9.78599991798401,
+      "ma50": 10.150699958801269,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
     "KULR": {
-      "asof": "2026-12-18",
-      "close": 1.350000023841858,
-      "change_pct": -5.5944004643660445,
-      "volume": 3353100,
-      "relative_volume_20d": 4.9042722791826945,
-      "ma20": 1.3535000085830688,
-      "ma50": 1.5930000042915344,
+      "asof": "2026-12-21",
+      "close": 1.2799999713897705,
+      "change_pct": -5.185188978951261,
+      "volume": 517200,
+      "relative_volume_20d": 0.6630769230769231,
+      "ma20": 1.3500000059604644,
+      "ma50": 1.5694000029563904,
       "alerts": [
         {
-          "id": "8babbd6bc9d98db1cc4b9f36",
+          "id": "2ee82521e6e34763f164b882",
           "ticker": "KULR",
           "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária -5.59%",
+          "date": "2026-12-21",
+          "title": "Variação diária -5.19%",
           "source_url": "https://finance.yahoo.com/quote/KULR/history/",
-          "relevance": "alta",
+          "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:37.247256+00:00",
+          "detected_at": "2026-12-22T03:56:30.578211+00:00",
           "details": {
-            "change_pct": -5.5944004643660445,
+            "change_pct": -5.185188978951261,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
             "related_news": []
-          }
-        },
-        {
-          "id": "3bbb0f3c35a1ac4db53b8546",
-          "ticker": "KULR",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 4.90× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/KULR/history/",
-          "relevance": "alta",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:37.247268+00:00",
-          "details": {
-            "relative_volume": 4.9042722791826945,
-            "average_volume": 683710.0
           }
         }
       ],
@@ -211,208 +89,160 @@
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "OKLO": {
-      "asof": "2026-12-18",
-      "close": 21.889999389648438,
-      "change_pct": 8.25915001486166,
-      "volume": 17273800,
-      "relative_volume_20d": 2.0429649709175117,
-      "ma20": 20.058999919891356,
-      "ma50": 23.624600067138672,
-      "alerts": [
-        {
-          "id": "052d284aac21fcfeb3b9ca0c",
-          "ticker": "OKLO",
-          "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária +8.26%",
-          "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:37.741448+00:00",
-          "details": {
-            "change_pct": 8.25915001486166,
-            "context": "Notícias próximas da sessão; relação causal não confirmada.",
-            "related_news": [
-              {
-                "title": "Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?",
-                "published_at": "2026-12-20T16:07:16Z",
-                "url": "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261220-f3w9238p"
-              },
-              {
-                "title": "NuScale Is Down 21% in a Month. What Will It Take to Get SMR Stock Back to $3.91?",
-                "published_at": "2026-12-20T05:27:11Z",
-                "url": "https://www.tikr.com/blog/nuscale-is-down-21-in-a-month-what-will-it-take-to-get-smr-stock-back-to-3-91?ref=yahoofinance&tlnk=yf-261220-wfp8gg9q"
-              },
-              {
-                "title": "Nuclear Stock newcleo Soars 61% in a Day",
-                "published_at": "2026-12-19T13:18:41Z",
-                "url": "https://247wallst.com/investing/2026/12/19/nuclear-stock-newcleo-soars-61-in-a-day/"
-              },
-              {
-                "title": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
-                "published_at": "2026-12-19T11:26:36Z",
-                "url": "https://www.tikr.com/blog/oklo-stock-nuclear-rally-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-9754h6j3"
-              },
-              {
-                "title": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
-                "published_at": "2026-12-19T03:20:02Z",
-                "url": "https://www.fool.com/investing/2026/12/18/bwx-technologies-vs-oklo-which-nuclear-stock-is-the-better-buy-after-nuscales-setback/"
-              }
-            ]
-          }
-        },
-        {
-          "id": "ee2f1294c263ca5e5f3f9f86",
-          "ticker": "OKLO",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 2.04× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:37.741463+00:00",
-          "details": {
-            "relative_volume": 2.0429649709175117,
-            "average_volume": 8455260.0
-          }
-        }
-      ],
+      "asof": "2026-12-21",
+      "close": 21.8799991607666,
+      "change_pct": -0.0456840071295983,
+      "volume": 16190800,
+      "relative_volume_20d": 1.8113837437740257,
+      "ma20": 20.160499858856202,
+      "ma50": 23.368200035095214,
+      "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "FIG": {
-      "asof": "2026-12-18",
-      "close": 14.720000267028809,
-      "change_pct": -1.8666648864746116,
-      "volume": 15188600,
-      "relative_volume_20d": 1.2352869175611936,
-      "ma20": 16.496000146865846,
-      "ma50": 19.218199977874757,
+      "asof": "2026-12-21",
+      "close": 14.470000267028809,
+      "change_pct": -1.6983695344080396,
+      "volume": 10939600,
+      "relative_volume_20d": 0.8887664826917773,
+      "ma20": 16.4310001373291,
+      "ma50": 19.057599983215333,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "RIVN": {
-      "asof": "2026-12-18",
-      "close": 12.569999694824219,
-      "change_pct": 6.345177828798199,
-      "volume": 45051700,
-      "relative_volume_20d": 1.3925615907058908,
-      "ma20": 11.767000007629395,
-      "ma50": 12.299800033569335,
+      "asof": "2026-12-21",
+      "close": 13.859999656677246,
+      "change_pct": 10.262529778614017,
+      "volume": 45499300,
+      "relative_volume_20d": 1.3811661289142623,
+      "ma20": 11.943499994277953,
+      "ma50": 12.297800025939942,
       "alerts": [
         {
-          "id": "5d5fb994b4dd89469832e88b",
+          "id": "ae47e1ac5d105fc3acfac8ef",
           "ticker": "RIVN",
           "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária +6.35%",
+          "date": "2026-12-21",
+          "title": "Variação diária +10.26%",
           "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
-          "relevance": "média",
+          "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:38.318855+00:00",
+          "detected_at": "2026-12-22T03:56:31.398237+00:00",
           "details": {
-            "change_pct": 6.345177828798199,
+            "change_pct": 10.262529778614017,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
               {
-                "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
-                "published_at": "2026-12-20T16:43:01Z",
-                "url": "https://www.fool.com/investing/2026/12/20/forget-robotaxi-rivian-ai-ambitions-much-bigger-than-you-think/"
+                "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+                "published_at": "2026-12-21T23:05:19Z",
+                "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/"
               },
               {
-                "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-                "published_at": "2026-12-20T16:03:01Z",
-                "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/"
+                "title": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
+                "published_at": "2026-12-21T17:54:51Z",
+                "url": "https://247wallst.com/investing/2026/12/21/rivian-is-up-8-today-extending-a-month-long-rebound-but-still-down-31-this-year-what-will-it-take-to-get-rivn-stock-back-to-17/"
               },
               {
-                "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
-                "published_at": "2026-12-20T13:51:42Z",
-                "url": "https://www.tikr.com/blog/tesla-just-gained-13-in-a-week-on-self-driving-wins-in-europe-and-south-america-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-8f555763"
+                "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
+                "published_at": "2026-12-21T17:47:19Z",
+                "url": "https://247wallst.com/investing/2026/12/21/tesla-is-back-near-400-after-a-14-run-is-the-rally-real/"
               },
               {
-                "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
-                "published_at": "2026-12-19T19:21:15Z",
-                "url": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&tlnk=yf-261219-xw7m54ww"
+                "title": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
+                "published_at": "2026-12-21T15:55:19Z",
+                "url": "https://247wallst.com/investing/2026/12/21/tesla-is-a-granny-shot-says-tom-lee-tsla-is-up-14-in-a-week-as-elon-musk-says-used-tesla-prices-are-rising-fast/"
               },
               {
-                "title": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
-                "published_at": "2026-12-19T15:03:18Z",
-                "url": "https://247wallst.com/investing/2026/12/19/lucids-technology-could-be-more-valuable-than-its-current-vehicle-sales-suggest/"
+                "title": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
+                "published_at": "2026-12-21T15:05:02Z",
+                "url": "https://www.fool.com/investing/2026/12/21/rivian-will-outperform-lucid-in-2027-and-its-homegrown-ai-chip-is-the-big-reason-why/"
               }
             ]
           }
         }
       ],
-      "technical_alerts": [
-        {
-          "type": "ma50_cross",
-          "message": "Cruzou a média móvel de 50 sessões para cima"
-        }
-      ],
+      "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "BIDU": {
-      "asof": "2026-12-18",
-      "close": 62.150001525878906,
-      "change_pct": 0.4038772113688527,
-      "volume": 2584600,
-      "relative_volume_20d": 0.9018946207705152,
-      "ma20": 63.58050022125244,
-      "ma50": 72.54180015563965,
+      "asof": "2026-12-21",
+      "close": 63.150001525878906,
+      "change_pct": 1.6090104190642718,
+      "volume": 2372600,
+      "relative_volume_20d": 0.8495903517818265,
+      "ma20": 63.64300022125244,
+      "ma50": 72.09820014953613,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "ASTS": {
-      "asof": "2026-12-18",
-      "close": 28.1200008392334,
-      "change_pct": 8.320500119172557,
-      "volume": 18589800,
-      "relative_volume_20d": 1.185117467506139,
-      "ma20": 26.267500019073488,
-      "ma50": 33.30899997711182,
+      "asof": "2026-12-21",
+      "close": 32.83000183105469,
+      "change_pct": 16.749647408437607,
+      "volume": 54660300,
+      "relative_volume_20d": 3.472574373100847,
+      "ma20": 26.745500087738037,
+      "ma50": 32.94630001068115,
       "alerts": [
         {
-          "id": "bc7e9f1cb0e16d47f02bfcb5",
+          "id": "70a0dc1e0942b52bc34546ee",
           "ticker": "ASTS",
           "category": "movement",
-          "date": "2026-12-18",
-          "title": "Variação diária +8.32%",
+          "date": "2026-12-21",
+          "title": "Variação diária +16.75%",
           "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
-          "relevance": "média",
+          "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:38.921733+00:00",
+          "detected_at": "2026-12-22T03:56:32.121123+00:00",
           "details": {
-            "change_pct": 8.320500119172557,
+            "change_pct": 16.749647408437607,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
               {
-                "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-                "published_at": "2026-12-20T19:43:01Z",
-                "url": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/"
+                "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
+                "published_at": "2026-12-21T16:36:24Z",
+                "url": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html"
               },
               {
-                "title": "How to Play AST SpaceMobile Stock on a Key Step for Its Public Safety Readiness Program",
-                "published_at": "2026-12-20T15:43:24Z",
-                "url": "https://www.barchart.com/story/news/9371699/how-to-play-ast-spacemobile-stock-on-a-key-step-for-its-public-safety-readiness-program"
+                "title": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
+                "published_at": "2026-12-22T02:54:15Z",
+                "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-worst-year-ever-big-three-telecom-win-analyst-wooing-elon-musk-starlink-partner/cNdW6HiRaEA"
               },
               {
-                "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027",
-                "published_at": "2026-12-20T13:49:01Z",
-                "url": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-best-performing-space-stock-of-2027/"
+                "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+                "published_at": "2026-12-21T22:05:09Z",
+                "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/"
               },
               {
-                "title": "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?",
-                "published_at": "2026-12-19T19:07:10Z",
-                "url": "https://www.tikr.com/blog/intuitive-machines-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261219-252383g4"
+                "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
+                "published_at": "2026-12-21T20:57:02Z",
+                "url": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/"
               },
               {
-                "title": "Should Data Breach Settlement Require Action From AT&T (T) Investors?",
-                "published_at": "2026-12-19T10:08:30Z",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/data-breach-settlement-require-action-100830641.html"
+                "title": "Why AST SpaceMobile Stock Is Skyrocketing Again Today",
+                "published_at": "2026-12-21T19:07:01Z",
+                "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/"
               }
             ]
+          }
+        },
+        {
+          "id": "757dea2e5ff3e30e3bdb6811",
+          "ticker": "ASTS",
+          "category": "volume",
+          "date": "2026-12-21",
+          "title": "Volume 3.47× a média das 20 sessões anteriores",
+          "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+          "relevance": "alta",
+          "status": "confirmado",
+          "detected_at": "2026-12-22T03:56:32.121136+00:00",
+          "details": {
+            "relative_volume": 3.472574373100847,
+            "average_volume": 15740570.0
           }
         }
       ],
@@ -420,141 +250,109 @@
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "AAOI": {
-      "asof": "2026-12-18",
-      "close": 35.400001525878906,
-      "change_pct": -4.940923924962737,
-      "volume": 11320800,
-      "relative_volume_20d": 1.0456391063557804,
-      "ma20": 37.376750469207764,
-      "ma50": 55.21510028839111,
+      "asof": "2026-12-21",
+      "close": 34.400001525878906,
+      "change_pct": -2.824858635299654,
+      "volume": 7136700,
+      "relative_volume_20d": 0.6587414988591302,
+      "ma20": 37.45025053024292,
+      "ma50": 53.710300331115725,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "ADUR": {
-      "asof": "2026-12-18",
-      "close": 7.489999771118164,
-      "change_pct": 1.2162118187954318,
-      "volume": 222700,
-      "relative_volume_20d": 0.8921203381003886,
-      "ma20": 8.009249949455262,
-      "ma50": 9.14919997215271,
+      "asof": "2026-12-21",
+      "close": 7.320000171661377,
+      "change_pct": -2.2696876455499337,
+      "volume": 240800,
+      "relative_volume_20d": 1.0441192411924118,
+      "ma20": 7.996749949455261,
+      "ma50": 9.073399982452393,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "LULU": {
-      "asof": "2026-12-18",
-      "close": 90.66000366210938,
-      "change_pct": -1.851249359777607,
-      "volume": 5153700,
-      "relative_volume_20d": 1.2907063234266567,
-      "ma20": 99.16950073242188,
-      "ma50": 102.00039993286133,
+      "asof": "2026-12-21",
+      "close": 89.94000244140625,
+      "change_pct": -0.7941773567388899,
+      "volume": 4646900,
+      "relative_volume_20d": 1.1268790815992473,
+      "ma20": 98.53550071716309,
+      "ma50": 101.90919998168945,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "SOFI": {
-      "asof": "2026-12-18",
-      "close": 13.130000114440918,
-      "change_pct": 4.123715082643331,
-      "volume": 63608600,
-      "relative_volume_20d": 1.1446585280331891,
-      "ma20": 12.954999780654907,
-      "ma50": 14.501499938964844,
+      "asof": "2026-12-21",
+      "close": 13.0600004196167,
+      "change_pct": -0.5331279071904227,
+      "volume": 49570100,
+      "relative_volume_20d": 0.8868978506681376,
+      "ma20": 12.983999824523925,
+      "ma50": 14.44669994354248,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "UBER": {
-      "asof": "2026-12-18",
-      "close": 59.83000183105469,
-      "change_pct": 1.5272382847754118,
-      "volume": 28674200,
-      "relative_volume_20d": 1.238553320722126,
-      "ma20": 62.83399906158447,
-      "ma50": 66.33599937438964,
+      "asof": "2026-12-21",
+      "close": 60.41999816894531,
+      "change_pct": 0.9861212098181582,
+      "volume": 21935400,
+      "relative_volume_20d": 0.9475398215409218,
+      "ma20": 62.68149890899658,
+      "ma50": 66.11419929504395,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "SYF": {
-      "asof": "2026-12-18",
-      "close": 62.540000915527344,
-      "change_pct": 1.164673607663258,
-      "volume": 8871100,
-      "relative_volume_20d": 2.504372227217485,
-      "ma20": 65.3185001373291,
-      "ma50": 70.08761322021485,
-      "alerts": [
-        {
-          "id": "25fd7ce9fb51ccc25d996451",
-          "ticker": "SYF",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 2.50× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/SYF/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:40.618979+00:00",
-          "details": {
-            "relative_volume": 2.504372227217485,
-            "average_volume": 3542245.0
-          }
-        }
-      ],
+      "asof": "2026-12-21",
+      "close": 62.66999816894531,
+      "change_pct": 0.20786257037883615,
+      "volume": 3089400,
+      "relative_volume_20d": 0.8164473414720841,
+      "ma20": 65.06399993896484,
+      "ma50": 69.89161102294922,
+      "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "CROX": {
-      "asof": "2026-12-18",
-      "close": 144.52999877929688,
-      "change_pct": -0.02075178459014504,
-      "volume": 1897400,
-      "relative_volume_20d": 1.90483839392829,
-      "ma20": 155.2324981689453,
-      "ma50": 145.78599884033204,
+      "asof": "2026-12-21",
+      "close": 144.07000732421875,
+      "change_pct": -0.3182671133766135,
+      "volume": 1190700,
+      "relative_volume_20d": 1.1493964389657652,
+      "ma20": 154.70249862670897,
+      "ma50": 146.36779891967774,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "PYPL": {
-      "asof": "2026-12-18",
-      "close": 55.369998931884766,
-      "change_pct": 2.083328205106927,
-      "volume": 21454700,
-      "relative_volume_20d": 2.1976814162464757,
-      "ma20": 56.31307888031006,
-      "ma50": 56.985592727661135,
-      "alerts": [
-        {
-          "id": "638030bd52fefa0c496a885b",
-          "ticker": "PYPL",
-          "category": "volume",
-          "date": "2026-12-18",
-          "title": "Volume 2.20× a média das 20 sessões anteriores",
-          "source_url": "https://finance.yahoo.com/quote/PYPL/history/",
-          "relevance": "média",
-          "status": "confirmado",
-          "detected_at": "2026-12-21T02:02:41.021419+00:00",
-          "details": {
-            "relative_volume": 2.1976814162464757,
-            "average_volume": 9762425.0
-          }
-        }
-      ],
+      "asof": "2026-12-21",
+      "close": 55.41999816894531,
+      "change_pct": 0.09030023121736619,
+      "volume": 7426000,
+      "relative_volume_20d": 0.7168946663944282,
+      "ma20": 56.42600708007812,
+      "ma50": 56.986072082519534,
+      "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
     },
     "DECK": {
-      "asof": "2026-12-18",
-      "close": 75.69999694824219,
-      "change_pct": 1.7199661526342336,
-      "volume": 7050600,
-      "relative_volume_20d": 1.5337911110772715,
-      "ma20": 78.87649955749512,
-      "ma50": 82.33559936523437,
+      "asof": "2026-12-21",
+      "close": 75.68000030517578,
+      "change_pct": -0.026415645802568832,
+      "volume": 3255400,
+      "relative_volume_20d": 0.6841454329183781,
+      "ma20": 78.7634994506836,
+      "ma50": 82.19139938354492,
       "alerts": [],
       "technical_alerts": [],
       "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
