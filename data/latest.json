@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-22T03:56:34.267724+00:00",
+  "generated_at_utc": "2026-12-23T03:20:00.032273+00:00",
   "stocks": {
     "NFLX": {
       "asof": "2026-12-21",
       "close": 63.06999969482422,
       "change_pct": 2.5028456786602593,
-      "volume": 45936500,
-      "relative_volume_20d": 1.0539259323160055,
+      "volume": 46011100,
+      "relative_volume_20d": 1.0556374879319268,
       "ma20": 60.03949966430664,
       "ma50": 62.754799880981444,
       "alerts": [],
@@ -39,8 +39,8 @@
       "asof": "2026-12-21",
       "close": 32.38999938964844,
       "change_pct": 2.0157461091289353,
-      "volume": 37406800,
-      "relative_volume_20d": 1.3956675385515716,
+      "volume": 37557100,
+      "relative_volume_20d": 1.401275311230451,
       "ma20": 34.574398803710935,
       "ma50": 36.07007850646973,
       "alerts": [],
@@ -77,7 +77,7 @@
           "source_url": "https://finance.yahoo.com/quote/KULR/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-22T03:56:30.578211+00:00",
+          "detected_at": "2026-12-23T03:19:56.662694+00:00",
           "details": {
             "change_pct": -5.185188978951261,
             "context": "Sem notícia próxima disponível; causa não confirmada.",
@@ -92,8 +92,8 @@
       "asof": "2026-12-21",
       "close": 21.8799991607666,
       "change_pct": -0.0456840071295983,
-      "volume": 16190800,
-      "relative_volume_20d": 1.8113837437740257,
+      "volume": 16258800,
+      "relative_volume_20d": 1.8189914033446852,
       "ma20": 20.160499858856202,
       "ma50": 23.368200035095214,
       "alerts": [],
@@ -104,8 +104,8 @@
       "asof": "2026-12-21",
       "close": 14.470000267028809,
       "change_pct": -1.6983695344080396,
-      "volume": 10939600,
-      "relative_volume_20d": 0.8887664826917773,
+      "volume": 10963000,
+      "relative_volume_20d": 0.8906675700893958,
       "ma20": 16.4310001373291,
       "ma50": 19.057599983215333,
       "alerts": [],
@@ -116,8 +116,8 @@
       "asof": "2026-12-21",
       "close": 13.859999656677246,
       "change_pct": 10.262529778614017,
-      "volume": 45499300,
-      "relative_volume_20d": 1.3811661289142623,
+      "volume": 45577200,
+      "relative_volume_20d": 1.3835308431283804,
       "ma20": 11.943499994277953,
       "ma50": 12.297800025939942,
       "alerts": [
@@ -130,35 +130,35 @@
           "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-22T03:56:31.398237+00:00",
+          "detected_at": "2026-12-23T03:19:57.550384+00:00",
           "details": {
             "change_pct": 10.262529778614017,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
               {
-                "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
-                "published_at": "2026-12-21T23:05:19Z",
-                "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/"
+                "title": "Here's Why Rivian Automotive (RIVN) Fell More Than Broader Market",
+                "published_at": "2026-12-22T21:50:03Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-rivian-automotive-rivn-215003991.html"
               },
               {
-                "title": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
-                "published_at": "2026-12-21T17:54:51Z",
-                "url": "https://247wallst.com/investing/2026/12/21/rivian-is-up-8-today-extending-a-month-long-rebound-but-still-down-31-this-year-what-will-it-take-to-get-rivn-stock-back-to-17/"
+                "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+                "published_at": "2026-12-22T21:50:02Z",
+                "url": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/"
               },
               {
-                "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
-                "published_at": "2026-12-21T17:47:19Z",
-                "url": "https://247wallst.com/investing/2026/12/21/tesla-is-back-near-400-after-a-14-run-is-the-rally-real/"
+                "title": "Rivian Automotive (RIVN) Jumped, So What Is Behind The Move?",
+                "published_at": "2026-12-22T17:09:54Z",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-automotive-rivn-jumped-behind-170954064.html"
               },
               {
-                "title": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
-                "published_at": "2026-12-21T15:55:19Z",
-                "url": "https://247wallst.com/investing/2026/12/21/tesla-is-a-granny-shot-says-tom-lee-tsla-is-up-14-in-a-week-as-elon-musk-says-used-tesla-prices-are-rising-fast/"
+                "title": "What Is The Best Case For Rivian Stock Now?",
+                "published_at": "2026-12-22T17:00:47Z",
+                "url": "https://www.trefis.com/stock/rivn/articles/637517/what-is-the-best-case-for-rivian-stock-now/2026-12-22"
               },
               {
-                "title": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
-                "published_at": "2026-12-21T15:05:02Z",
-                "url": "https://www.fool.com/investing/2026/12/21/rivian-will-outperform-lucid-in-2027-and-its-homegrown-ai-chip-is-the-big-reason-why/"
+                "title": "Why Did General Motors Stock Move?",
+                "published_at": "2026-12-22T16:50:31Z",
+                "url": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22"
               }
             ]
           }
@@ -183,8 +183,8 @@
       "asof": "2026-12-21",
       "close": 32.83000183105469,
       "change_pct": 16.749647408437607,
-      "volume": 54660300,
-      "relative_volume_20d": 3.472574373100847,
+      "volume": 54795000,
+      "relative_volume_20d": 3.4811318776893088,
       "ma20": 26.745500087738037,
       "ma50": 32.94630001068115,
       "alerts": [
@@ -197,35 +197,35 @@
           "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-22T03:56:32.121123+00:00",
+          "detected_at": "2026-12-23T03:19:58.047928+00:00",
           "details": {
             "change_pct": 16.749647408437607,
             "context": "Notícias próximas da sessão; relação causal não confirmada.",
             "related_news": [
               {
-                "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
-                "published_at": "2026-12-21T16:36:24Z",
-                "url": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html"
+                "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+                "published_at": "2026-12-22T23:17:14Z",
+                "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/"
               },
               {
-                "title": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
-                "published_at": "2026-12-22T02:54:15Z",
-                "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-worst-year-ever-big-three-telecom-win-analyst-wooing-elon-musk-starlink-partner/cNdW6HiRaEA"
+                "title": "Is AST SpaceMobile Stock A Buy At $33?",
+                "published_at": "2026-12-22T20:30:05Z",
+                "url": "https://www.trefis.com/stock/asts/articles/637550/is-ast-spacemobile-stock-a-buy-at-33/2026-12-22"
               },
               {
-                "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
-                "published_at": "2026-12-21T22:05:09Z",
-                "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/"
+                "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
+                "published_at": "2026-12-22T18:56:41Z",
+                "url": "https://247wallst.com/investing/2026/12/22/rocket-lab-is-down-8-today-and-19-this-year-as-space-stocks-slide-what-will-it-take-to-get-rklb-stock-back-to-70/"
               },
               {
-                "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
-                "published_at": "2026-12-21T20:57:02Z",
-                "url": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/"
+                "title": "AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win. Can ASTS Hit $53 by 2028?",
+                "published_at": "2026-12-22T17:57:11Z",
+                "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
               },
               {
-                "title": "Why AST SpaceMobile Stock Is Skyrocketing Again Today",
-                "published_at": "2026-12-21T19:07:01Z",
-                "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/"
+                "title": "Can ASTS' New Satellite Deal With Major U.S. Carriers Drive Growth?",
+                "published_at": "2026-12-22T15:38:00Z",
+                "url": "https://finance.yahoo.com/technology/articles/asts-satellite-deal-major-u-153800234.html"
               }
             ]
           }
@@ -235,13 +235,13 @@
           "ticker": "ASTS",
           "category": "volume",
           "date": "2026-12-21",
-          "title": "Volume 3.47× a média das 20 sessões anteriores",
+          "title": "Volume 3.48× a média das 20 sessões anteriores",
           "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
           "relevance": "alta",
           "status": "confirmado",
-          "detected_at": "2026-12-22T03:56:32.121136+00:00",
+          "detected_at": "2026-12-23T03:19:58.047941+00:00",
           "details": {
-            "relative_volume": 3.472574373100847,
+            "relative_volume": 3.4811318776893088,
             "average_volume": 15740570.0
           }
         }
@@ -253,8 +253,8 @@
       "asof": "2026-12-21",
       "close": 34.400001525878906,
       "change_pct": -2.824858635299654,
-      "volume": 7136700,
-      "relative_volume_20d": 0.6587414988591302,
+      "volume": 7180700,
+      "relative_volume_20d": 0.6628028473745228,
       "ma20": 37.45025053024292,
       "ma50": 53.710300331115725,
       "alerts": [],
@@ -289,8 +289,8 @@
       "asof": "2026-12-21",
       "close": 13.0600004196167,
       "change_pct": -0.5331279071904227,
-      "volume": 49570100,
-      "relative_volume_20d": 0.8868978506681376,
+      "volume": 49707300,
+      "relative_volume_20d": 0.8893526043424629,
       "ma20": 12.983999824523925,
       "ma50": 14.44669994354248,
       "alerts": [],
@@ -301,8 +301,8 @@
       "asof": "2026-12-21",
       "close": 60.41999816894531,
       "change_pct": 0.9861212098181582,
-      "volume": 21935400,
-      "relative_volume_20d": 0.9475398215409218,
+      "volume": 21964300,
+      "relative_volume_20d": 0.948788210029052,
       "ma20": 62.68149890899658,
       "ma50": 66.11419929504395,
       "alerts": [],
