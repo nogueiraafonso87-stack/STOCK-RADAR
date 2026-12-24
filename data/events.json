@@ -1,6 +1,231 @@
 {
-  "generated_at_utc": "2026-12-23T03:20:00.034676+00:00",
+  "generated_at_utc": "2026-12-24T03:15:13.004465+00:00",
   "events": [
+    {
+      "id": "c807643a1f8f20dfbb278ade",
+      "ticker": "AEVA",
+      "category": "movement",
+      "date": "2026-12-22",
+      "title": "Variação diária -7.40%",
+      "source_url": "https://finance.yahoo.com/quote/AEVA/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:04.530736+00:00",
+      "details": {
+        "change_pct": -7.403935859458977,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now?",
+            "published_at": "2026-12-23T12:58:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/hesai-stock-worth-buying-growth-125800809.html"
+          },
+          {
+            "title": "Hesai's Q3 Revenue Climbs as New Robotics Spending Weighs on Profit",
+            "published_at": "2026-12-23T12:58:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/hesais-q3-revenue-climbs-robotics-125800408.html"
+          },
+          {
+            "title": "Hesai Stock Jumps 20.1% in 1 Week: Can the Rally Continue Higher Now?",
+            "published_at": "2026-12-23T12:58:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/hesai-stock-jumps-20-1-125800032.html"
+          },
+          {
+            "title": "RIVN's Shares Rally 24% in a Month: What's Driving the Upside?",
+            "published_at": "2026-12-22T13:50:00Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/rivns-shares-rally-24-month-135000943.html"
+          },
+          {
+            "title": "Can Goodyear's NIO Partnership Strengthen Its Premium Tire Push?",
+            "published_at": "2026-12-22T12:28:00Z",
+            "url": "https://finance.yahoo.com/technology/articles/goodyears-nio-partnership-strengthen-premium-122800726.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aae7826e65afb21f2f2ddc98",
+      "ticker": "KULR",
+      "category": "volume",
+      "date": "2026-12-22",
+      "title": "Volume 2.12× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:05.329768+00:00",
+      "details": {
+        "relative_volume": 2.1155873013741853,
+        "average_volume": 744805.0
+      }
+    },
+    {
+      "id": "5ebe02ad7b4d30c66bbed006",
+      "ticker": "RIVN",
+      "category": "movement",
+      "date": "2026-12-22",
+      "title": "Variação diária -5.19%",
+      "source_url": "https://finance.yahoo.com/quote/RIVN/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:06.702991+00:00",
+      "details": {
+        "change_pct": -5.194800369332064,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "5 Next Generation Stocks to Buy According to Hedge Funds",
+            "published_at": "2026-12-23T20:15:50Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/5-next-generation-stocks-buy-201550816.html"
+          },
+          {
+            "title": "Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Should You Buy the Stock Before the Report?",
+            "published_at": "2026-12-23T16:54:02Z",
+            "url": "https://www.fool.com/investing/2026/12/23/rivian-needs-25200-deliveries-quarter-hit-guidance-should-you-buy-stock-before-report/"
+          },
+          {
+            "title": "‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
+            "published_at": "2026-12-23T16:04:23Z",
+            "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/"
+          },
+          {
+            "title": "Lucid Just Gained 22% in a Month. Did December’s Record Low Mark the Bottom?",
+            "published_at": "2026-12-23T14:07:22Z",
+            "url": "https://www.tikr.com/blog/lucid-just-gained-22-in-a-month-did-decembers-record-low-mark-the-bottom?ref=yahoofinance&tlnk=yf-261223-pmr3pp2v"
+          },
+          {
+            "title": "What Next For Rivian Stock After The Drop?",
+            "published_at": "2026-12-23T13:50:12Z",
+            "url": "https://www.trefis.com/stock/rivn/articles/638090/what-next-for-rivian-stock-after-the-drop/2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3725db39f562e5f1fcfb60bb",
+      "ticker": "OKLO",
+      "category": "movement",
+      "date": "2026-12-22",
+      "title": "Variação diária -6.81%",
+      "source_url": "https://finance.yahoo.com/quote/OKLO/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:05.727664+00:00",
+      "details": {
+        "change_pct": -6.8098712443733,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
+            "published_at": "2026-12-23T22:32:01Z",
+            "url": "https://www.fool.com/investing/2026/12/23/oklos-first-aurora-reactor-targets-late-2027-here-are-the-regulatory-milestones-that-decide-whether-it-gets-there/"
+          },
+          {
+            "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
+            "published_at": "2026-12-23T20:15:44Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-oklo-oklo-201544178.html"
+          },
+          {
+            "title": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits “The Longest of the Long Term”",
+            "published_at": "2026-12-22T17:47:57Z",
+            "url": "https://www.tikr.com/blog/oklo-sinks-6-nuscale-down-7-as-ai-selloff-hits-the-longest-of-the-long-term?ref=yahoofinance&tlnk=yf-261222-jwfh4pm8"
+          },
+          {
+            "title": "Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal",
+            "published_at": "2026-12-22T12:40:07Z",
+            "url": "https://www.trefis.com/stock/vst/articles/637211/vistra-stock-jumps-6-on-amazon-s-nuclear-deal-talen-rose-52-in-3-months-after-its-own/2026-12-22"
+          },
+          {
+            "title": "Fervo Energy Is Up 38% in a Week. Is a Conditional $4.8 Billion DOE Loan Really That Good?",
+            "published_at": "2026-12-22T12:23:45Z",
+            "url": "https://www.tikr.com/blog/fervo-energy-stock-doe-loan?ref=yahoofinance&tlnk=yf-261222-mr3gqhvj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3262e494ee81c748e5e5cd4e",
+      "ticker": "ASTS",
+      "category": "movement",
+      "date": "2026-12-22",
+      "title": "Variação diária -8.25%",
+      "source_url": "https://finance.yahoo.com/quote/ASTS/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:07.808929+00:00",
+      "details": {
+        "change_pct": -8.254647702327677,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
+            "published_at": "2026-12-24T02:56:36Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J"
+          },
+          {
+            "title": "Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue?",
+            "published_at": "2026-12-23T20:15:47Z",
+            "url": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-turn-carrier-201547253.html"
+          },
+          {
+            "title": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
+            "published_at": "2026-12-23T19:35:00Z",
+            "url": "https://www.marketbeat.com/articles/ast-spacemobile-gets-a-stronger-signal-from-americas-big-3-carriers/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          },
+          {
+            "title": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s What the Gift Means for Shareholders",
+            "published_at": "2026-12-23T18:53:59Z",
+            "url": "https://247wallst.com/investing/2026/12/23/elon-musk-gifted-1-5-billion-of-spacex-stock-for-trump-accounts-today-spcx-is-gaining-5-heres-what-the-gift-means-for-shareholders/"
+          },
+          {
+            "title": "Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge Starlink’s Bandwidth",
+            "published_at": "2026-12-23T16:36:25Z",
+            "url": "https://www.tikr.com/blog/starship-could-fly-more-than-40-times-in-2027-per-sequoias-shaun-maguire-that-would-supercharge-starlinks-bandwidth?ref=yahoofinance&tlnk=yf-261223-v328hmwh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a9b970f23c57da5b1ea3cf0",
+      "ticker": "AAOI",
+      "category": "movement",
+      "date": "2026-12-22",
+      "title": "Variação diária -7.99%",
+      "source_url": "https://finance.yahoo.com/quote/AAOI/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-24T03:15:08.508655+00:00",
+      "details": {
+        "change_pct": -7.994191236531845,
+        "context": "Notícias próximas da sessão; relação causal não confirmada.",
+        "related_news": [
+          {
+            "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+            "published_at": "2026-12-23T16:55:09Z",
+            "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/"
+          },
+          {
+            "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+            "published_at": "2026-12-23T14:10:26Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN"
+          },
+          {
+            "title": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+            "published_at": "2026-12-23T02:27:45Z",
+            "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk"
+          },
+          {
+            "title": "Applied Optoelectronics (AAOI) Stock Looks Hard To Call On Export Curbs",
+            "published_at": "2026-12-22T23:13:09Z",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-stock-looks-231309700.html"
+          },
+          {
+            "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
+            "published_at": "2026-12-22T19:41:03Z",
+            "url": "https://www.tikr.com/blog/lumentum-sinks-8-with-marvell-as-congress-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-2778vqjm"
+          }
+        ]
+      }
+    },
     {
       "id": "ae47e1ac5d105fc3acfac8ef",
       "ticker": "RIVN",
