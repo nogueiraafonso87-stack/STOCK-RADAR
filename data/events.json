@@ -1,6 +1,22 @@
 {
-  "generated_at_utc": "2026-12-24T03:15:13.004465+00:00",
+  "generated_at_utc": "2026-12-25T03:05:21.584281+00:00",
   "events": [
+    {
+      "id": "114d74798b0199b227027b5a",
+      "ticker": "KULR",
+      "category": "movement",
+      "date": "2026-12-24",
+      "title": "Variação diária +5.30%",
+      "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-25T03:05:15.399506+00:00",
+      "details": {
+        "change_pct": 5.303025034943221,
+        "context": "Sem notícia próxima disponível; causa não confirmada.",
+        "related_news": []
+      }
+    },
     {
       "id": "c807643a1f8f20dfbb278ade",
       "ticker": "AEVA",
