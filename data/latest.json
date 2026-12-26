@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T03:05:21.581927+00:00",
+  "generated_at_utc": "2026-12-26T02:59:31.692755+00:00",
   "stocks": {
     "NFLX": {
       "asof": "2026-12-24",
@@ -67,7 +67,7 @@
           "source_url": "https://finance.yahoo.com/quote/KULR/history/",
           "relevance": "média",
           "status": "confirmado",
-          "detected_at": "2026-12-25T03:05:15.399506+00:00",
+          "detected_at": "2026-12-26T02:59:23.218912+00:00",
           "details": {
             "change_pct": 5.303025034943221,
             "context": "Sem notícia próxima disponível; causa não confirmada.",

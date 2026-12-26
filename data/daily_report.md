@@ -1,6 +1,6 @@
 # STOCK-RADAR — Monitorização diária
 
-Execução UTC: 2026-12-25T03:05:21.590321+00:00
+Execução UTC: 2026-12-26T02:59:31.704740+00:00
 
 Dados de fecho Yahoo Finance; podem sofrer atrasos ou revisões.
 
