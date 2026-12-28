@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-27T02:34:18.830305+00:00",
+  "generated_at_utc": "2026-12-28T02:51:38.445377+00:00",
   "state": "degraded",
   "sources": {
     "market": {
       "state": "ok",
-      "last_attempt_at_utc": "2026-12-27T02:34:18.359952+00:00",
-      "last_success_at_utc": "2026-12-27T02:34:18.359935+00:00",
+      "last_attempt_at_utc": "2026-12-28T02:51:38.223352+00:00",
+      "last_success_at_utc": "2026-12-28T02:51:38.223344+00:00",
       "successes": 19,
       "errors": 0
     },
     "sec": {
       "state": "configuration_required",
-      "last_attempt_at_utc": "2026-12-27T02:34:18.779335+00:00",
+      "last_attempt_at_utc": "2026-12-28T02:51:38.398365+00:00",
       "last_success_at_utc": "2026-11-12T12:07:18.180668+00:00",
       "successes": 0,
       "errors": 1
