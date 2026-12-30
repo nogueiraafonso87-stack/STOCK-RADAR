@@ -1,0 +1,251 @@
+{
+  "generated_at_utc": "2026-12-30T03:31:24.366693+00:00",
+  "stocks": {
+    "NFLX": {
+      "asof": "2026-12-29",
+      "close": 63.029998779296875,
+      "change_pct": -2.4303401422728577,
+      "volume": 33457700,
+      "relative_volume_20d": 0.8251074828163747,
+      "ma20": 61.15349941253662,
+      "ma50": 62.082599792480465,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SE": {
+      "asof": "2026-12-29",
+      "close": 74.0199966430664,
+      "change_pct": -2.886387486752162,
+      "volume": 4101200,
+      "relative_volume_20d": 0.9052882057802294,
+      "ma20": 72.91350059509277,
+      "ma50": 73.3528003692627,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "NKE": {
+      "asof": "2026-12-29",
+      "close": 33.41999816894531,
+      "change_pct": -0.8014261465407735,
+      "volume": 16916000,
+      "relative_volume_20d": 0.670407356884516,
+      "ma20": 33.98949966430664,
+      "ma50": 35.82642959594727,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AEVA": {
+      "asof": "2026-12-29",
+      "close": 9.5600004196167,
+      "change_pct": 0.20964840506967342,
+      "volume": 1031500,
+      "relative_volume_20d": 0.7330601976384304,
+      "ma20": 9.96749997138977,
+      "ma50": 9.989099979400635,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "KULR": {
+      "asof": "2026-12-29",
+      "close": 1.350000023841858,
+      "change_pct": -6.89655314160863,
+      "volume": 773600,
+      "relative_volume_20d": 0.9561004548151077,
+      "ma20": 1.3485000073909759,
+      "ma50": 1.5042000031471252,
+      "alerts": [
+        {
+          "id": "4cfc3ad031c27cab346c16dd",
+          "ticker": "KULR",
+          "category": "movement",
+          "date": "2026-12-29",
+          "title": "Variação diária -6.90%",
+          "source_url": "https://finance.yahoo.com/quote/KULR/history/",
+          "relevance": "média",
+          "status": "confirmado",
+          "detected_at": "2026-12-30T03:31:17.378964+00:00",
+          "details": {
+            "change_pct": -6.89655314160863,
+            "context": "Sem notícia próxima disponível; causa não confirmada.",
+            "related_news": []
+          }
+        }
+      ],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "OKLO": {
+      "asof": "2026-12-29",
+      "close": 20.229999542236328,
+      "change_pct": -1.02740208578459,
+      "volume": 8138900,
+      "relative_volume_20d": 0.9304449820059172,
+      "ma20": 20.17699975967407,
+      "ma50": 22.39319999694824,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "FIG": {
+      "asof": "2026-12-29",
+      "close": 14.109999656677246,
+      "change_pct": -0.35310869543547785,
+      "volume": 9925800,
+      "relative_volume_20d": 0.856945273021911,
+      "ma20": 15.672500038146973,
+      "ma50": 18.279799995422362,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "RIVN": {
+      "asof": "2026-12-29",
+      "close": 12.800000190734863,
+      "change_pct": 0.7081050536409839,
+      "volume": 23947600,
+      "relative_volume_20d": 0.7317799098796827,
+      "ma20": 12.252499961853028,
+      "ma50": 12.289400024414062,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "BIDU": {
+      "asof": "2026-12-29",
+      "close": 59.38999938964844,
+      "change_pct": -2.4794779940831457,
+      "volume": 3055100,
+      "relative_volume_20d": 1.1522591838274119,
+      "ma20": 63.109000015258786,
+      "ma50": 70.03980018615722,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ASTS": {
+      "asof": "2026-12-29",
+      "close": 26.469999313354492,
+      "change_pct": -0.11321013828493598,
+      "volume": 15667000,
+      "relative_volume_20d": 0.9430177591545765,
+      "ma20": 27.182999992370604,
+      "ma50": 31.22020008087158,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "AAOI": {
+      "asof": "2026-12-29",
+      "close": 30.81999969482422,
+      "change_pct": -3.233911065334749,
+      "volume": 5782500,
+      "relative_volume_20d": 0.6377484199665713,
+      "ma20": 35.53775014877319,
+      "ma50": 48.007700233459474,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "ADUR": {
+      "asof": "2026-12-29",
+      "close": 7.349999904632568,
+      "change_pct": -4.545453419510814,
+      "volume": 188300,
+      "relative_volume_20d": 0.9826996842627143,
+      "ma20": 7.825249981880188,
+      "ma50": 8.801299982070923,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "LULU": {
+      "asof": "2026-12-29",
+      "close": 97.77999877929688,
+      "change_pct": -1.312074109540795,
+      "volume": 2529300,
+      "relative_volume_20d": 0.5912812144957758,
+      "ma20": 96.18700065612794,
+      "ma50": 101.92800018310547,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SOFI": {
+      "asof": "2026-12-29",
+      "close": 12.779999732971191,
+      "change_pct": -2.813687424277167,
+      "volume": 41216900,
+      "relative_volume_20d": 0.7647376369481037,
+      "ma20": 12.969249820709228,
+      "ma50": 14.271599922180176,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "UBER": {
+      "asof": "2026-12-29",
+      "close": 58.86000061035156,
+      "change_pct": -3.2862306604377944,
+      "volume": 20955800,
+      "relative_volume_20d": 0.942895471732326,
+      "ma20": 61.47849941253662,
+      "ma50": 65.11019935607911,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "SYF": {
+      "asof": "2026-12-29",
+      "close": 62.709999084472656,
+      "change_pct": -1.6776414476375678,
+      "volume": 4150000,
+      "relative_volume_20d": 1.1803168653059366,
+      "ma20": 63.77449989318848,
+      "ma50": 68.92744033813477,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "CROX": {
+      "asof": "2026-12-29",
+      "close": 140.97999572753906,
+      "change_pct": -0.7742159975642648,
+      "volume": 555500,
+      "relative_volume_20d": 0.5448455453604759,
+      "ma20": 150.18649826049804,
+      "ma50": 148.56179870605467,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "PYPL": {
+      "asof": "2026-12-29",
+      "close": 56.4900016784668,
+      "change_pct": -0.5632805616770598,
+      "volume": 4825500,
+      "relative_volume_20d": 0.5283451044454676,
+      "ma20": 56.20993995666504,
+      "ma50": 57.00618766784668,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    },
+    "DECK": {
+      "asof": "2026-12-29",
+      "close": 74.19000244140625,
+      "change_pct": -0.9743669852913195,
+      "volume": 1964800,
+      "relative_volume_20d": 0.4330743806571278,
+      "ma20": 76.48049964904786,
+      "ma50": 81.24519958496094,
+      "alerts": [],
+      "technical_alerts": [],
+      "data_source": "Yahoo Finance / yfinance; fecho ajustado; dados secundários"
+    }
+  },
+  "errors": {}
+}
