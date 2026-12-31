@@ -1,6 +1,21 @@
 {
-  "generated_at_utc": "2026-12-30T03:31:24.369276+00:00",
+  "generated_at_utc": "2026-12-31T03:42:15.955756+00:00",
   "events": [
+    {
+      "id": "165ef18a0f1476a7f7f6809c",
+      "ticker": "SE",
+      "category": "volume",
+      "date": "2026-12-30",
+      "title": "Volume 2.31× a média das 20 sessões anteriores",
+      "source_url": "https://finance.yahoo.com/quote/SE/history/",
+      "relevance": "média",
+      "status": "confirmado",
+      "detected_at": "2026-12-31T03:42:11.168416+00:00",
+      "details": {
+        "relative_volume": 2.3142525847690663,
+        "average_volume": 4445755.0
+      }
+    },
     {
       "id": "4cfc3ad031c27cab346c16dd",
       "ticker": "KULR",
